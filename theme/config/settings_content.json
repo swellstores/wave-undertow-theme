@@ -1,0 +1,99 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        {
+          "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true,
+          "description": "Over the home page's first section, the header always scrolls away with it."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product cards",
+      "description": "Every product wall: home, categories, search and the rows under a product.",
+      "fields": [
+        {
+          "id": "card_hover", "label": "On hover", "type": "select", "default": "second_photo",
+          "options": [
+            { "value": "second_photo", "label": "Show the second photo" },
+            { "value": "zoom", "label": "Zoom the photo" },
+            { "value": "none", "label": "Nothing" }
+          ]
+        },
+        {
+          "id": "card_sizes", "label": "Sizes on cards", "type": "select", "default": "range",
+          "options": [
+            { "value": "range", "label": "The range, such as S–XXL" },
+            { "value": "all", "label": "Every size, sold-out ones struck through" },
+            { "value": "none", "label": "None" }
+          ]
+        },
+        {
+          "id": "size_option", "label": "Size option's name", "type": "text", "default": "Size",
+          "description": "The product option cards read for sizes and Choose size. An option named Size in another language is found too."
+        },
+        {
+          "id": "card_swatches", "label": "Colour swatches", "type": "toggle", "default": true,
+          "description": "From the option whose values have swatch colours or images."
+        },
+        {
+          "id": "card_badge_tags", "label": "Badges from product tags", "type": "text", "default": "new, limited, restock, exclusive",
+          "description": "Product tags that show as a badge on the photo, separated by commas. A card shows the first of these it has."
+        },
+        {
+          "id": "sale_badge", "label": "Sale badge", "type": "select", "default": "percent",
+          "options": [
+            { "value": "percent", "label": "Percent off" },
+            { "value": "word", "label": "The word Sale" },
+            { "value": "none", "label": "None" }
+          ],
+          "description": "On cards and on the product page."
+        },
+        {
+          "id": "card_quick_add", "label": "Quick add", "type": "toggle", "default": true,
+          "description": "A product with nothing to choose adds in one click; any other links to its page with Choose size or Choose options."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Drops",
+      "description": "Swell can't lock a product until a time, so the countdown and Coming soon are a display: keep drop products inactive until release, by hand or with a drop app.",
+      "fields": [
+        {
+          "id": "drop_attribute", "label": "Drop date attribute", "type": "text", "default": "Drop date",
+          "description": "A product attribute holding the release, such as 2026-12-05 18:00. While it is ahead, the product says Coming soon."
+        },
+        {
+          "id": "drop_time_zone", "label": "Time zone of drop dates", "type": "text", "default": "UTC",
+          "description": "For release times written without one, such as America/New_York or Europe/London."
+        },
+        {
+          "id": "drop_before_release", "label": "The buy button before a release", "type": "select", "default": "alerts",
+          "options": [
+            { "value": "alerts", "label": "Hidden, with the drop alerts sign-up in its place" },
+            { "value": "buy", "label": "Shown" }
+          ],
+          "description": "On the page of a product whose drop date is ahead. Without newsletter sign-ups, the release date shows in its place."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product page",
+      "fields": [
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
+          "description": "Drop pieces usually sell one at a time."
+        },
+        {
+          "id": "phone_buy_bar", "label": "Buy bar at the foot of phones", "type": "toggle", "default": true,
+          "description": "It shows once the buy box has scrolled away: one-click add, or Choose size to go back to the sizes."
+        }
+      ]
+    }
+  ]
+}

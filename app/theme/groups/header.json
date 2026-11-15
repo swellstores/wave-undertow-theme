@@ -1,0 +1,35 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": [
+    {
+      "id": "ticker",
+      "type": "ticker",
+      "props": {
+        "items": [
+          {
+            "text": "New arrivals",
+            "link": "/products?sort=newest"
+          },
+          {
+            "text": "Shop all",
+            "link": "/products"
+          }
+        ],
+        "motion": "scroll",
+        "tone": "acid",
+        "pause_control": "show"
+      }
+    },
+    {
+      "id": "header",
+      "type": "site_header",
+      "props": {
+        "menu": "main_menu",
+        "layout": "left",
+        "over_hero": "yes",
+        "promos": []
+      }
+    }
+  ]
+}

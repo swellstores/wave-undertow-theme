@@ -1,0 +1,2935 @@
+{
+  "format": 1,
+  "theme": "theme-street",
+  "store": {
+    "name": "Night Garage",
+    "tagline": "Made after dark.",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "studio@nightgarage.example",
+    "phone": "+1 (510) 555-0187",
+    "address": {
+      "address1": "2140 Halcyon Way, Unit 4",
+      "city": "Oakland",
+      "state": "CA",
+      "zip": "94607",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA",
+      "GB",
+      "AU"
+    ],
+    "voice": "Short, dry and confident. Talks like the friend who runs the print shop: plain facts about weight, cut and fabric, a little night-shift humour, no hype words, no exclamation marks. Headlines in capitals; body copy in sentence case.",
+    "story": "Night Garage started in a rented garage in West Oakland, where two friends screen printed tees after their night shifts. The blanks got heavier, the runs stayed small, and the drops became a Friday-night ritual. Everything is cut and sewn in small runs in Los Angeles and Porto, and most pieces never come back once they sell out.",
+    "policies": {
+      "refund": "<p>Unworn items with their tags can be returned within 30 days of delivery for a refund to the original payment method. Drop pieces can be exchanged for another size within 14 days while stock lasts, but they can't be refunded. Start a return from your order confirmation email or write to studio@nightgarage.example. Return shipping in the US is free; international returns are at your cost.</p>",
+      "shipping": "<p>Orders ship from Oakland within 2 business days; drop orders ship within 5. US shipping is $8, and free on orders over $150. Canada $18, United Kingdom and Australia $24, with duties calculated at checkout. You'll get a tracking link by email as soon as your order leaves the garage.</p>",
+      "privacy": "<p>We collect what we need to run the shop: your name, email, shipping address and order history, plus basic analytics about how the site is used. We never sell your data. Drop alerts and newsletters are opt-in and every email has an unsubscribe link. To see or delete what we hold about you, email studio@nightgarage.example.</p>",
+      "terms": "<p>Prices are in US dollars and include no taxes unless stated. Drop pieces are limited to one per size per customer, and we cancel orders that break that limit or come from automated checkouts. Colours can vary a little between screens and runs. These terms are governed by the laws of California.</p>"
+    }
+  },
+  "art_direction": "Night Garage, a bold streetwear label: black and white with one acid-lime accent (#c6ff00). Two photo modes, both photographic and realistic, never illustration. PRODUCT SHOTS: e-commerce studio photography on a seamless pale warm-grey paper backdrop (close to #f0f0ec), hard direct flash with a crisp short shadow, garments laid flat top-down and neatly squared, caps, bags and small goods at a three-quarter angle, generous margin around the item, true-to-life matte fabrics with visible heavyweight texture; garment colours only matte black, bone off-white, heather and concrete grey, washed graphite, olive and brown duck, with acid-lime appearing only as a small detail or a single colourway. LIFESTYLE, LOOKBOOK AND BANNERS: candid night street photography in an industrial city: concrete car parks, chain-link fences, loading docks, roll-up garage doors, wet asphalt; sodium-orange street light mixed with cool white, on-camera flash with slight motion blur, 35mm lens, high contrast, deep blacks, a little film grain; invented adult models of varied ethnicities aged 20 to 35 with natural, unposed attitude, never resembling any real person. ALWAYS AVOID: any text, letters, numbers, logos, brand marks, readable signs, graffiti words, labels or tags with marks, watermarks; graphic prints are abstract shapes only; no real people, no celebrities.",
+  "attributes": [
+    {
+      "id": "drop_date",
+      "name": "Drop date",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "fabric",
+      "name": "Fabric",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "fit",
+      "name": "Fit",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Boxy",
+        "Relaxed",
+        "Oversized",
+        "Regular"
+      ]
+    },
+    {
+      "id": "made_in",
+      "name": "Made in",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "colour",
+      "name": "Colour",
+      "type": "select",
+      "visible": false,
+      "filterable": true,
+      "values": [
+        "Black",
+        "Bone",
+        "Acid",
+        "Heather grey",
+        "Grey",
+        "Graphite",
+        "Olive",
+        "Brown",
+        "Faded black"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "tees",
+      "name": "Tees",
+      "description": "Heavyweight blanks and small-run graphics, cut boxy.",
+      "parent": null,
+      "image": {
+        "prompt": "Invented model in a black boxy heavyweight t-shirt standing against a raw concrete wall at night, harsh flash, deep shadow behind, waist-up, arms crossed",
+        "alt": "A black boxy heavyweight tee, arms crossed, against a concrete wall at night",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "hoodies-crews",
+      "name": "Hoodies & Crews",
+      "description": "500 gsm fleece, loopback terry and polar. Built for cold nights.",
+      "parent": null,
+      "image": {
+        "prompt": "Two invented friends in oversized heavyweight hoodies, one black and one acid-lime, sitting on the edge of a parking garage roof at blue hour, city lights blurred behind",
+        "alt": "Two friends in heavyweight hoodies, black and acid lime, on a rooftop ledge at blue hour",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "outerwear",
+      "name": "Outerwear",
+      "description": "Work jackets, coach jackets and varsities that take a beating.",
+      "parent": null,
+      "image": {
+        "prompt": "Invented model in a black coach jacket walking through light rain under sodium-vapour street lights, wet asphalt reflections, flash freezing the raindrops",
+        "alt": "Walking away in a black jacket through light rain, under orange street lights",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "pants-shorts",
+      "name": "Pants & Shorts",
+      "description": "Cargos, carpenters and fleece that stack right over sneakers.",
+      "parent": null,
+      "image": {
+        "prompt": "Low-angle shot of an invented model's legs in black ripstop cargo pants and white sneakers mid-stride across a painted car park floor at night, motion blur",
+        "alt": "Black ripstop cargos and white sneakers mid-stride across a car park floor at night",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "headwear",
+      "name": "Headwear",
+      "description": "Caps, beanies and buckets to finish the fit.",
+      "parent": null,
+      "image": {
+        "prompt": "Close portrait of an invented model wearing a washed black six-panel cap low over the eyes, chain-link fence behind, night, flash, face partly in shadow",
+        "alt": "A washed black six-panel cap pulled low, a chain-link fence and night lights behind",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "accessories",
+      "name": "Accessories",
+      "description": "Bags, socks and small things that make the day easier.",
+      "parent": null,
+      "image": {
+        "prompt": "Top-down flat lay on rough concrete at night: a black ballistic nylon sling bag, folded black, bone and acid-lime crew socks and a black carabiner, hard flash",
+        "alt": "A black sling bag, crew socks in black, bone and acid lime, and a carabiner on concrete",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "drop-01",
+      "name": "Drop 01: Afterhours",
+      "description": "Four pieces, one night. Friday, December 11, 6 PM Pacific.",
+      "parent": null,
+      "image": {
+        "prompt": "A black and bone varsity jacket hanging on a single hanger in an empty dark garage, lit only by one acid-lime fluorescent tube, haze in the air, cinematic",
+        "alt": "The Afterhours varsity jacket on a hanger in a dark garage, under one lime tube light",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "archive",
+      "name": "Archive",
+      "description": "Past drops. Sold out, kept here for the record.",
+      "parent": null
+    }
+  ],
+  "products": [
+    {
+      "slug": "afterhours-varsity-jacket",
+      "name": "Afterhours Varsity Jacket",
+      "description_html": "<p>The centrepiece of Drop 01. A wool-blend body with smooth satin sleeves, snap front and a quilted lining that keeps the cold out on long nights. Numbered run, no restock.</p><h3>Fit</h3><p>Relaxed through the body with a dropped shoulder. Take your usual size; size down for a closer fit.</p><h3>Fabric</h3><ul><li>Body: 70% wool, 30% recycled polyester</li><li>Sleeves: polyester satin</li><li>Rib knit collar, cuffs and hem</li><li>Quilted satin lining</li></ul><h3>Care</h3><ul><li>Dry clean only</li><li>Store on a wide hanger</li></ul>",
+      "price": 260,
+      "sale_price": null,
+      "categories": [
+        "drop-01",
+        "outerwear"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "drop_date": "2026-12-11T18:00:00-08:00",
+        "fabric": "Wool blend body, satin sleeves",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 48,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "afterhours-heavy-hoodie",
+        "afterhours-five-panel"
+      ],
+      "cross_sells": [
+        {
+          "product": "crew-socks-3-pack",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Varsity jacket with a matte black wool body and bone off-white satin sleeves, black and bone striped rib collar, cuffs and hem, laid flat top-down, front view, snap buttons, blank chest with no patch, no lettering",
+          "alt": "Afterhours Varsity Jacket, front",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Invented male model in his mid-twenties wearing a black and bone varsity jacket over a black hoodie, standing under a single acid-lime fluorescent tube in a dark garage at night, three-quarter view, hands in pockets, flash",
+          "alt": "Afterhours Varsity Jacket on a model at night",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "afterhours-graphic-tee",
+      "name": "Afterhours Graphic Tee",
+      "description_html": "<p>Drop 01's graphic: a broken grid that dissolves into static, screen printed by hand in two passes on our heaviest blank.</p><h3>Fit</h3><p>Boxy, cropped a touch shorter than our Box Tee.</p><h3>Fabric</h3><ul><li>100% cotton jersey, 300 gsm</li><li>Water-based screen print</li><li>Ribbed crew neck</li></ul><h3>Care</h3><ul><li>Wash cold, inside out</li><li>Hang dry</li><li>Don't iron the print</li></ul>",
+      "price": 55,
+      "sale_price": null,
+      "categories": [
+        "drop-01",
+        "tees"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "drop_date": "2026-12-11T18:00:00-08:00",
+        "fabric": "100% cotton, 300 gsm",
+        "fit": "Boxy",
+        "made_in": "USA",
+        "colour": [
+          "Black",
+          "Bone"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Bone",
+              "price": 0,
+              "color": "#e8e2d4"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 120,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "afterhours-varsity-jacket"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Boxy heavyweight black t-shirt laid flat top-down with an abstract screen-printed graphic on the chest: a broken square grid dissolving into scattered dots, printed in bone and acid-lime, no letters or numbers",
+          "alt": "Afterhours Graphic Tee in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "afterhours-heavy-hoodie",
+      "name": "Afterhours Heavy Hoodie",
+      "description_html": "<p>Our 500 gsm hoodie in a washed graphite, with the static grid embroidered tonally on the hood. Made for the queue outside, and everything after.</p><h3>Fit</h3><p>Oversized with a double-lined hood and a long rib cuff.</p><h3>Fabric</h3><ul><li>100% cotton brushed fleece, 500 gsm</li><li>Tonal embroidery</li><li>Double-lined hood</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Dry flat</li><li>Expect a little extra fade with every wash</li></ul>",
+      "price": 160,
+      "sale_price": null,
+      "categories": [
+        "drop-01",
+        "hoodies-crews"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "drop_date": "2026-12-11T18:00:00-08:00",
+        "fabric": "100% cotton fleece, 500 gsm",
+        "fit": "Oversized",
+        "made_in": "Portugal",
+        "colour": [
+          "Graphite"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "afterhours-varsity-jacket",
+        "heavyweight-sweatpant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Oversized heavyweight hoodie in washed graphite grey laid flat top-down, double-lined hood, kangaroo pocket, subtle tonal stitched geometric grid on the hood, no letters",
+          "alt": "Afterhours Heavy Hoodie in graphite",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "afterhours-five-panel",
+      "name": "Afterhours Five-Panel",
+      "description_html": "<p>A nylon five-panel with a short brim and a reflective acid-lime binding that lights up in a camera flash.</p><h3>Fit</h3><p>One size. Adjustable strap at the back.</p><h3>Fabric</h3><ul><li>100% nylon ripstop</li><li>Reflective binding</li><li>Cotton sweatband</li></ul><h3>Care</h3><ul><li>Spot clean only</li></ul>",
+      "price": 45,
+      "sale_price": null,
+      "categories": [
+        "drop-01",
+        "headwear"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "drop_date": "2026-12-11T18:00:00-08:00",
+        "fabric": "Nylon ripstop",
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "afterhours-graphic-tee"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black nylon ripstop five-panel cap with a short flat brim and a thin reflective acid-lime binding along the brim edge, three-quarter angle, blank front panel with no logo",
+          "alt": "Afterhours Five-Panel cap",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "drop-00-satin-bomber",
+      "name": "Drop 00 Satin Bomber",
+      "description_html": "<p>Where it started. Our first drop: a padded satin bomber in black with an acid-lime lining. Sold out in under an hour, and it won't come back.</p><h3>Fit</h3><p>Classic bomber fit, cropped at the waist.</p><h3>Fabric</h3><ul><li>Shell: polyester satin</li><li>Padding: recycled polyester</li><li>Lining: acid-lime nylon</li></ul><h3>Care</h3><ul><li>Dry clean only</li></ul>",
+      "price": 240,
+      "sale_price": null,
+      "categories": [
+        "archive",
+        "outerwear"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "drop_date": "2026-09-18T18:00:00-07:00",
+        "fabric": "Polyester satin",
+        "fit": "Regular",
+        "made_in": "Portugal",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black padded satin bomber jacket laid flat top-down, front unzipped slightly to show a bright acid-lime lining, rib collar, cuffs and hem, no patches or lettering",
+          "alt": "Drop 00 Satin Bomber",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "nylon-track-jacket",
+      "name": "Nylon Track Jacket",
+      "description_html": "<p>A crinkle-nylon track jacket with a mesh lining and a hidden hood in the collar. Gone for now: sign up and we'll tell you if it ever comes back.</p><h3>Fit</h3><p>Regular fit with an elastic hem.</p><h3>Fabric</h3><ul><li>100% crinkle nylon</li><li>Mesh lining</li><li>Packable hood</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li></ul>",
+      "price": 180,
+      "sale_price": null,
+      "categories": [
+        "outerwear",
+        "archive"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "fabric": "Crinkle nylon",
+        "fit": "Regular",
+        "made_in": "Portugal",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "up_sells": [
+        "nylon-track-short"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black crinkle-nylon track jacket with thin bone off-white piping down the sleeves, full zip, laid flat top-down, matte texture, no logos",
+          "alt": "Nylon Track Jacket, front",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "canvas-work-jacket",
+      "name": "Canvas Work Jacket",
+      "description_html": "<p>12 oz cotton duck, triple stitched, with a corduroy collar and a blanket lining. Built like workwear, cut like ours.</p><h3>Fit</h3><p>Boxy, hip length. Room for a hoodie underneath.</p><h3>Fabric</h3><ul><li>12 oz cotton duck</li><li>Corduroy collar</li><li>Blanket-lined body</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li><li>It softens and fades with wear</li></ul>",
+      "price": 210,
+      "sale_price": null,
+      "categories": [
+        "outerwear"
+      ],
+      "tags": [
+        "exclusive"
+      ],
+      "attributes": {
+        "fabric": "12 oz cotton duck",
+        "fit": "Boxy",
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 30,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "double-knee-carpenter-pant",
+        "rib-knit-beanie"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Boxy hip-length work jacket in washed black cotton duck canvas with a black corduroy collar, metal snap buttons, two chest pockets, laid flat top-down, no labels",
+          "alt": "Canvas Work Jacket",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ripstop-puffer-vest",
+      "name": "Ripstop Puffer Vest",
+      "description_html": "<p>Box-quilted ripstop over recycled fill. Light enough to pack, warm enough to skip the jacket.</p><h3>Fit</h3><p>Regular fit with a high collar.</p><h3>Fabric</h3><ul><li>Nylon ripstop shell</li><li>Recycled polyester fill</li><li>Two-way zip</li></ul><h3>Care</h3><ul><li>Wash cold on gentle</li><li>Tumble dry low</li></ul>",
+      "price": 175,
+      "sale_price": null,
+      "categories": [
+        "outerwear"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Nylon ripstop",
+        "fit": "Regular",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Olive"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Olive",
+              "price": 0,
+              "color": "#4b4f3a"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 36,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "loopback-crewneck"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Box-quilted puffer vest in washed olive nylon ripstop with a high collar and black zip, laid flat top-down, matte texture, no logos",
+          "alt": "Ripstop Puffer Vest in olive",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "reflective-coach-jacket",
+      "name": "Reflective Coach Jacket",
+      "description_html": "<p>A nylon coach jacket shot through with reflective yarn, so it looks black by day and lights up silver in a flash. Snap front, drawcord hem.</p><h3>Fit</h3><p>Relaxed, slightly cropped.</p><h3>Fabric</h3><ul><li>Nylon with reflective yarn</li><li>Cotton jersey lining</li><li>Snap front</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li></ul>",
+      "price": 165,
+      "sale_price": null,
+      "categories": [
+        "outerwear"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "fabric": "Nylon, reflective yarn",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 28,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "ripstop-bucket-hat",
+        "ripstop-cargo-pant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black nylon coach jacket with a subtle reflective silver sheen, snap button front, drawcord hem, laid flat top-down, studio flash making the fabric glint, no logos",
+          "alt": "Reflective Coach Jacket",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Invented model in a black reflective coach jacket and bucket hat standing in light rain under a sodium street lamp at night, the jacket glowing silver in the camera flash, wet asphalt",
+          "alt": "Reflective Coach Jacket glowing in a flash at night",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "polar-half-zip",
+      "name": "Polar Half-Zip",
+      "description_html": "<p>Dense polar fleece with a nylon chest pocket and an acid-lime zip pull. Last season's colours, priced to clear.</p><h3>Fit</h3><p>Relaxed with a stand collar.</p><h3>Fabric</h3><ul><li>100% recycled polyester fleece</li><li>Nylon pocket</li><li>Half zip</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Don't tumble dry</li></ul>",
+      "price": 130,
+      "sale_price": 96,
+      "categories": [
+        "hoodies-crews"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Recycled polyester fleece",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Acid"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Acid",
+              "price": 0,
+              "color": "#c6ff00"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 22,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "nylon-track-short"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Half-zip polar fleece pullover in black with a stand collar and a small nylon chest pocket, acid-lime zip pull, laid flat top-down, fluffy fleece texture, no logos",
+          "alt": "Polar Half-Zip in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "full-zip-garage-hoodie",
+      "name": "Full-Zip Garage Hoodie",
+      "description_html": "<p>Our 450 gsm fleece with a two-way metal zip, so it opens from the bottom when you're sitting on a curb.</p><h3>Fit</h3><p>Relaxed with a long body.</p><h3>Fabric</h3><ul><li>100% cotton fleece, 450 gsm</li><li>Two-way metal zip</li><li>Double-lined hood</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Dry flat</li></ul>",
+      "price": 155,
+      "sale_price": null,
+      "categories": [
+        "hoodies-crews"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "100% cotton fleece, 450 gsm",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Graphite"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Graphite",
+              "price": 0,
+              "color": "#3d3f42"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 34,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "heavyweight-sweatpant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Full-zip heavyweight hoodie in graphite grey with a two-way silver metal zip, double-lined hood, laid flat top-down, no logos",
+          "alt": "Full-Zip Garage Hoodie in graphite",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "overdyed-faded-tee",
+      "name": "Overdyed Faded Tee",
+      "description_html": "<p>Garment dyed twice for a worn-in fade from the first wear. Every one comes out a little different.</p><h3>Fit</h3><p>Relaxed with a slightly longer body.</p><h3>Fabric</h3><ul><li>100% cotton jersey, 260 gsm</li><li>Garment dyed</li><li>Pre-shrunk</li></ul><h3>Care</h3><ul><li>Wash cold, inside out</li><li>Hang dry</li></ul>",
+      "price": 52,
+      "sale_price": 38,
+      "categories": [
+        "tees"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "100% cotton, 260 gsm",
+        "fit": "Relaxed",
+        "made_in": "USA",
+        "colour": [
+          "Faded black",
+          "Olive"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Faded black",
+              "price": 0,
+              "color": "#3a3a38"
+            },
+            {
+              "name": "Faded olive",
+              "price": 0,
+              "color": "#6b6b4e"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 55,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "ripstop-cargo-pant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Relaxed t-shirt in faded washed black with uneven garment-dye fading, laid flat top-down, soft wrinkles, no print, no labels",
+          "alt": "Overdyed Faded Tee in faded black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "garage-pocket-tee",
+      "name": "Garage Pocket Tee",
+      "description_html": "<p>A clean heavyweight tee with a squared-off chest pocket. The one you'll reach for on days you don't want to think.</p><h3>Fit</h3><p>Regular fit, true to size.</p><h3>Fabric</h3><ul><li>100% cotton jersey, 240 gsm</li><li>Ribbed crew neck</li><li>Squared chest pocket</li></ul><h3>Care</h3><ul><li>Wash cold, inside out</li><li>Hang dry</li></ul>",
+      "price": 42,
+      "sale_price": null,
+      "categories": [
+        "tees"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "100% cotton, 240 gsm",
+        "fit": "Regular",
+        "made_in": "USA",
+        "colour": [
+          "Grey",
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Concrete",
+              "price": 0,
+              "color": "#8d8d88"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "night-shift-6-panel"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Concrete-grey heavyweight t-shirt with a squared chest pocket, laid flat top-down, crisp folds, no print, no labels",
+          "alt": "Garage Pocket Tee in concrete grey",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "heavyweight-sweatpant",
+      "name": "Heavyweight Sweatpant",
+      "description_html": "<p>The other half of the hoodie. 450 gsm fleece, an open hem that stacks over sneakers, and deep side pockets that hold a phone without swinging.</p><h3>Fit</h3><p>Relaxed through the thigh, straight open hem.</p><h3>Fabric</h3><ul><li>100% cotton fleece, 450 gsm</li><li>Flat drawcord</li><li>Open hem</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Dry flat</li></ul>",
+      "price": 98,
+      "sale_price": null,
+      "categories": [
+        "pants-shorts"
+      ],
+      "tags": [
+        "restock"
+      ],
+      "attributes": {
+        "fabric": "100% cotton fleece, 450 gsm",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Heather grey",
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Heather grey",
+              "price": 0,
+              "color": "#b7b7b2"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 46,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "core-heavyweight-hoodie"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Heavyweight sweatpants in heather grey with a flat drawcord and straight open hem, laid flat top-down, fleece texture, no logos",
+          "alt": "Heavyweight Sweatpant in heather grey",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "nylon-track-short",
+      "name": "Nylon Track Short",
+      "description_html": "<p>Crinkle-nylon shorts with a mesh liner and a zip back pocket. For summer nights and the skatepark.</p><h3>Fit</h3><p>Relaxed, 7-inch inseam.</p><h3>Fabric</h3><ul><li>100% crinkle nylon</li><li>Mesh liner</li><li>Zip back pocket</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li></ul>",
+      "price": 68,
+      "sale_price": null,
+      "categories": [
+        "pants-shorts"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Crinkle nylon",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Acid"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Acid",
+              "price": 0,
+              "color": "#c6ff00"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "garage-pocket-tee"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black crinkle-nylon track shorts with an elastic waist and thin acid-lime side piping, laid flat top-down, no logos",
+          "alt": "Nylon Track Short in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "double-knee-carpenter-pant",
+      "name": "Double-Knee Carpenter Pant",
+      "description_html": "<p>Cotton duck with reinforced knees, a hammer loop and a wide, stacked leg. Breaks in like a good pair of boots.</p><h3>Fit</h3><p>Wide straight leg. Waist sizes in inches; inseam 32.</p><h3>Fabric</h3><ul><li>12 oz cotton duck</li><li>Double-layer knees</li><li>Hammer loop and tool pocket</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li></ul>",
+      "price": 135,
+      "sale_price": null,
+      "categories": [
+        "pants-shorts"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "12 oz cotton duck",
+        "fit": "Relaxed",
+        "made_in": "USA",
+        "colour": [
+          "Brown",
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Brown duck",
+              "price": 0,
+              "color": "#7a5a3a"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "28",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "30",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "32",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "34",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "36",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 32,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "canvas-work-jacket"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Wide-leg carpenter work pants in brown duck canvas with reinforced double knees and a hammer loop, laid flat top-down, rugged texture, no labels",
+          "alt": "Double-Knee Carpenter Pant in brown duck",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rib-knit-beanie",
+      "name": "Rib Knit Beanie",
+      "description_html": "<p>A deep-cuff rib beanie in a soft merino blend that doesn't itch. Fold it once or twice.</p><h3>Fit</h3><p>One size.</p><h3>Fabric</h3><ul><li>50% merino wool, 50% acrylic</li><li>Deep fold-over cuff</li></ul><h3>Care</h3><ul><li>Hand wash cold</li><li>Dry flat</li></ul>",
+      "price": 32,
+      "sale_price": null,
+      "categories": [
+        "headwear"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Merino blend",
+        "made_in": "Portugal",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 70,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "canvas-work-jacket"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black ribbed knit beanie with a deep fold-over cuff, three-quarter angle on a pale backdrop, no logo, no label",
+          "alt": "Rib Knit Beanie in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ripstop-bucket-hat",
+      "name": "Ripstop Bucket Hat",
+      "description_html": "<p>A packable ripstop bucket with a short, firm brim and an acid-lime tipped drawcord.</p><h3>Fit</h3><p>Two sizes: S/M fits 55–57 cm, L/XL fits 58–60 cm.</p><h3>Fabric</h3><ul><li>Nylon ripstop</li><li>Cotton lining</li><li>Toggle drawcord</li></ul><h3>Care</h3><ul><li>Spot clean</li><li>Air dry</li></ul>",
+      "price": 44,
+      "sale_price": null,
+      "categories": [
+        "headwear"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Nylon ripstop",
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S/M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L/XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 38,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "reflective-coach-jacket"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black nylon ripstop bucket hat with a short firm brim and a thin drawcord with an acid-lime toggle, three-quarter angle, no logo",
+          "alt": "Ripstop Bucket Hat",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "utility-sling-bag",
+      "name": "Utility Sling Bag",
+      "description_html": "<p>A compact sling in ballistic nylon with a magnetic buckle and a key clip inside. Fits a phone, wallet, keys and a camera.</p><h3>Fit</h3><p>Adjustable strap, worn across the chest or the back.</p><h3>Fabric</h3><ul><li>1680D ballistic nylon</li><li>Magnetic buckle</li><li>Internal key clip</li></ul><h3>Care</h3><ul><li>Wipe clean</li></ul>",
+      "price": 65,
+      "sale_price": 52,
+      "categories": [
+        "accessories"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Ballistic nylon",
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 26,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "carabiner-keyring"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Compact black ballistic nylon sling bag with a magnetic buckle strap and a small acid-lime zip pull, three-quarter angle, no logo, no labels",
+          "alt": "Utility Sling Bag in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "heavy-canvas-tote",
+      "name": "Heavy Canvas Tote",
+      "description_html": "<p>18 oz canvas with long handles and an inside pocket. Sold out for now.</p><h3>Fit</h3><p>Holds a hoodie, a laptop and lunch.</p><h3>Fabric</h3><ul><li>18 oz cotton canvas</li><li>Inside pocket</li></ul><h3>Care</h3><ul><li>Spot clean</li></ul>",
+      "price": 36,
+      "sale_price": null,
+      "categories": [
+        "accessories"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "18 oz cotton canvas",
+        "made_in": "USA",
+        "colour": [
+          "Bone"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Heavy bone off-white canvas tote bag with long black handles, standing upright, three-quarter angle, completely blank with no print",
+          "alt": "Heavy Canvas Tote",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "carabiner-keyring",
+      "name": "Carabiner Keyring",
+      "description_html": "<p>An anodised aluminium carabiner with a split ring. Clip it to a belt loop and stop losing your keys.</p><h3>Fit</h3><p>7 cm long.</p><h3>Fabric</h3><ul><li>Anodised aluminium</li><li>Steel split ring</li></ul><h3>Care</h3><ul><li>Keep away from the dryer</li></ul>",
+      "price": 18,
+      "sale_price": null,
+      "categories": [
+        "accessories"
+      ],
+      "tags": [],
+      "attributes": {
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 90,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "utility-sling-bag"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Matte black anodised aluminium carabiner keyring with a steel split ring, lying on the pale backdrop, crisp flash shadow, no engraving",
+          "alt": "Carabiner Keyring",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "crew-socks-3-pack",
+      "name": "Crew Socks 3-Pack",
+      "description_html": "<p>Three pairs of cushioned crew socks: black, bone and acid. Ribbed through the arch so they stay up.</p><h3>Fit</h3><p>One size, fits US 8–12.</p><h3>Fabric</h3><ul><li>80% combed cotton, 17% polyamide, 3% elastane</li><li>Cushioned sole</li></ul><h3>Care</h3><ul><li>Wash warm</li><li>Tumble dry low</li></ul>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "accessories"
+      ],
+      "tags": [],
+      "attributes": {
+        "fabric": "Combed cotton blend",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Bone",
+          "Acid"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 150,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "night-shift-6-panel"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three pairs of ribbed crew socks folded in a neat row: one black, one bone off-white, one acid-lime, top-down on the pale backdrop, no logos",
+          "alt": "Crew Socks 3-Pack",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rib-long-sleeve",
+      "name": "Rib Long Sleeve",
+      "description_html": "<p>A fitted rib-knit long sleeve for layering under everything. Back after selling through twice.</p><h3>Fit</h3><p>Slim, stretchy rib. Size up for a looser fit.</p><h3>Fabric</h3><ul><li>95% cotton, 5% elastane rib</li><li>Thumbholes at the cuff</li></ul><h3>Care</h3><ul><li>Wash cold, inside out</li><li>Hang dry</li></ul>",
+      "price": 58,
+      "sale_price": null,
+      "categories": [
+        "tees"
+      ],
+      "tags": [
+        "restock"
+      ],
+      "attributes": {
+        "fabric": "Cotton rib with stretch",
+        "fit": "Regular",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Bone"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Bone",
+              "price": 0,
+              "color": "#e8e2d4"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 44,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "reflective-coach-jacket"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black rib-knit long sleeve top with thumbholes at the cuffs, laid flat top-down, visible ribbed texture, no print, no labels",
+          "alt": "Rib Long Sleeve in black",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "loopback-crewneck",
+      "name": "Loopback Crewneck",
+      "description_html": "<p>Loopback terry knitted on vintage machines, so it's soft from day one and never pills.</p><h3>Fit</h3><p>Relaxed with a dropped shoulder.</p><h3>Fabric</h3><ul><li>100% cotton loopback terry, 420 gsm</li><li>V-insert at the neck</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Dry flat</li></ul>",
+      "price": 120,
+      "sale_price": null,
+      "categories": [
+        "hoodies-crews"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "fabric": "Loopback terry, 420 gsm",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Heather grey",
+          "Black"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Heather grey",
+              "price": 0,
+              "color": "#b7b7b2"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "heavyweight-sweatpant"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Heather grey loopback terry crewneck sweatshirt with a small V-insert at the neck, laid flat top-down, soft texture, no print, no labels",
+          "alt": "Loopback Crewneck in heather grey",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Invented model in her late twenties wearing a heather grey crewneck sweatshirt and black cargo pants, sitting on a concrete loading dock at night, flash, relaxed pose",
+          "alt": "Loopback Crewneck on a model",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ripstop-cargo-pant",
+      "name": "Ripstop Cargo Pant",
+      "description_html": "<p>Six pockets, one clean silhouette. Cotton ripstop with bellowed thigh pockets and a drawcord ankle you can cinch or leave loose.</p><h3>Fit</h3><p>Relaxed, tapered from the knee. Waist sizes in inches; inseam 31.</p><h3>Fabric</h3><ul><li>100% cotton ripstop</li><li>Bellowed cargo pockets</li><li>Drawcord ankle</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Hang dry</li></ul>",
+      "price": 120,
+      "sale_price": null,
+      "categories": [
+        "pants-shorts"
+      ],
+      "tags": [
+        "limited"
+      ],
+      "attributes": {
+        "fabric": "100% cotton ripstop",
+        "fit": "Relaxed",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Olive"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Olive",
+              "price": 0,
+              "color": "#4b4f3a"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "28",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "30",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "32",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "34",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "36",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 50,
+        "status": "in_stock"
+      },
+      "variant_stock": [
+        {
+          "values": {
+            "Colour": "Black",
+            "Size": "28"
+          },
+          "level": 0
+        },
+        {
+          "values": {
+            "Colour": "Olive",
+            "Size": "28"
+          },
+          "level": 0
+        }
+      ],
+      "up_sells": [
+        "heavyweight-box-tee",
+        "utility-sling-bag"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Black cotton ripstop cargo pants with bellowed thigh pockets and drawcord ankles, laid flat top-down, crisp grid texture, no labels",
+          "alt": "Ripstop Cargo Pant in black",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Close crop of an invented model walking on wet asphalt at night in black ripstop cargo pants and white sneakers, motion blur, puddle reflections, flash",
+          "alt": "Ripstop Cargo Pant in motion",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "core-heavyweight-hoodie",
+      "name": "Core Heavyweight Hoodie",
+      "description_html": "<p>The hoodie everything else is measured against: 500 gsm brushed fleece, no drawcords, a hood that holds its shape. Back in stock in all three colours.</p><h3>Fit</h3><p>Oversized with a dropped shoulder and a long rib cuff.</p><h3>Fabric</h3><ul><li>100% cotton brushed fleece, 500 gsm</li><li>Double-lined hood</li><li>Side-seam pockets</li></ul><h3>Care</h3><ul><li>Wash cold</li><li>Dry flat</li></ul>",
+      "price": 140,
+      "sale_price": null,
+      "categories": [
+        "hoodies-crews"
+      ],
+      "tags": [
+        "restock"
+      ],
+      "attributes": {
+        "fabric": "100% cotton fleece, 500 gsm",
+        "fit": "Oversized",
+        "made_in": "Portugal",
+        "colour": [
+          "Black",
+          "Bone",
+          "Acid"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Bone",
+              "price": 0,
+              "color": "#e8e2d4"
+            },
+            {
+              "name": "Acid",
+              "price": 0,
+              "color": "#c6ff00"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "variant_stock": [
+        {
+          "values": {
+            "Colour": "Acid",
+            "Size": "S"
+          },
+          "level": 0
+        },
+        {
+          "values": {
+            "Colour": "Bone",
+            "Size": "S"
+          },
+          "level": 0
+        }
+      ],
+      "up_sells": [
+        "heavyweight-sweatpant",
+        "rib-knit-beanie"
+      ],
+      "cross_sells": [
+        {
+          "product": "crew-socks-3-pack",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Oversized heavyweight hoodie in matte black, no drawcords, double-lined hood, laid flat top-down, dense fleece texture, no logos",
+          "alt": "Core Heavyweight Hoodie in black",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Back view of the same oversized black heavyweight hoodie laid flat top-down, hood spread out, no print, no logos",
+          "alt": "Core Heavyweight Hoodie, back",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "night-shift-6-panel",
+      "name": "Night Shift 6-Panel",
+      "description_html": "<p>A washed cotton twill six-panel with a curved brim and a brass slider. Broken in before it gets to you.</p><h3>Fit</h3><p>One size, adjustable.</p><h3>Fabric</h3><ul><li>100% cotton twill</li><li>Brass slider buckle</li></ul><h3>Care</h3><ul><li>Spot clean only</li></ul>",
+      "price": 38,
+      "sale_price": null,
+      "categories": [
+        "headwear"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "fabric": "Cotton twill",
+        "made_in": "USA",
+        "colour": [
+          "Black"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 85,
+        "status": "in_stock"
+      },
+      "up_sells": [
+        "heavyweight-box-tee"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Washed black cotton twill six-panel baseball cap with a curved brim and a brass slider buckle, three-quarter angle, blank front panel with no embroidery or logo",
+          "alt": "Night Shift 6-Panel cap",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "heavyweight-box-tee",
+      "name": "Heavyweight Box Tee",
+      "description_html": "<p>Our signature blank: 300 gsm cotton, a thick rib collar that won't stretch out, and a boxy cut that hangs right. Three colours, made in small runs.</p><h3>Fit</h3><p>Boxy and slightly cropped with a dropped shoulder. True to size for the intended fit.</p><h3>Fabric</h3><ul><li>100% cotton jersey, 300 gsm</li><li>Ribbed crew neck</li><li>Pre-shrunk</li></ul><h3>Care</h3><ul><li>Wash cold, inside out</li><li>Hang dry</li></ul>",
+      "price": 48,
+      "sale_price": null,
+      "categories": [
+        "tees"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "fabric": "100% cotton, 300 gsm",
+        "fit": "Boxy",
+        "made_in": "USA",
+        "colour": [
+          "Black",
+          "Bone",
+          "Acid"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Bone",
+              "price": 0,
+              "color": "#e8e2d4"
+            },
+            {
+              "name": "Black",
+              "price": 0,
+              "color": "#0b0b0b"
+            },
+            {
+              "name": "Acid",
+              "price": 0,
+              "color": "#c6ff00"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XL",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "XXL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 140,
+        "status": "in_stock"
+      },
+      "variant_stock": [
+        {
+          "values": {
+            "Colour": "Acid",
+            "Size": "L"
+          },
+          "level": 0
+        },
+        {
+          "values": {
+            "Colour": "Bone",
+            "Size": "XXL"
+          },
+          "level": 0
+        }
+      ],
+      "up_sells": [
+        "night-shift-6-panel",
+        "ripstop-cargo-pant"
+      ],
+      "cross_sells": [
+        {
+          "product": "crew-socks-3-pack",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Boxy heavyweight t-shirt in bone off-white laid flat top-down, thick ribbed collar, dropped shoulders, crisp folds, no print, no labels",
+          "alt": "Heavyweight Box Tee in bone",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Invented male model in his early twenties wearing a bone heavyweight boxy t-shirt and black cargo pants, leaning against a chain-link fence at night, flash, slight motion blur",
+          "alt": "Heavyweight Box Tee on a model",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About",
+      "template": null,
+      "content_html": "<h2>Made after dark</h2><p>Night Garage started in a rented garage in West Oakland, where two friends screen printed tees after their night shifts. The blanks got heavier, the runs stayed small, and the drops became a Friday-night ritual.</p><h3>How we make things</h3><p>Every piece is cut and sewn in small runs by two family workshops, one in Los Angeles and one in Porto. We use heavyweight cotton, real duck canvas and nylon that holds up, and we test every sample by wearing it for a month first.</p><h3>Why drops</h3><p>Small runs mean less waste and no warehouse full of leftovers. When something sells out, most of the time it stays sold out. The good stuff comes back as something new.</p>"
+    },
+    {
+      "slug": "drops",
+      "title": "Drops",
+      "template": "drops",
+      "content_html": "<h2>How drops work</h2><p>We release new pieces in small numbered runs, usually on a Friday at 6 PM Pacific. The countdown below shows the next one. Sign up for drop alerts and we'll email you when it goes live.</p><ul><li>One per size per customer.</li><li>Drop orders ship within 5 business days.</li><li>Sold out means sold out: most pieces never come back.</li></ul>"
+    },
+    {
+      "slug": "lookbook",
+      "title": "Lookbook",
+      "template": "lookbook",
+      "content_html": "<h2>FW26: Afterhours</h2><p>Shot in one night across three Oakland car parks, a loading dock and a rooftop. Everything in these photos is in the shop or in Drop 01.</p>"
+    },
+    {
+      "slug": "size-guide",
+      "title": "Size guide",
+      "template": null,
+      "content_html": "<h2>Size guide</h2><p>Measurements in inches, taken with the garment laid flat. Chest is measured across, armpit to armpit.</p><h3>Tees (Box Tee, Graphic Tee)</h3><ul><li>S: chest 21.5, length 27</li><li>M: chest 22.5, length 28</li><li>L: chest 23.5, length 29</li><li>XL: chest 24.5, length 30</li><li>XXL: chest 25.5, length 31</li></ul><h3>Hoodies and crews</h3><ul><li>S: chest 23, length 27</li><li>M: chest 24, length 28</li><li>L: chest 25, length 29</li><li>XL: chest 26, length 30</li><li>XXL: chest 27, length 31</li></ul><h3>Pants</h3><p>Waist sizes in inches. Cargo inseam 31, carpenter inseam 32. Between sizes? Take the larger one; every pant has belt loops.</p>"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "template": null,
+      "content_html": "<h3>When is the next drop?</h3><p>The countdown on the Drops page shows the date and time. Sign up for drop alerts to get an email the moment it goes live.</p><h3>Will a sold-out piece come back?</h3><p>Core pieces (Box Tee, Core Hoodie, Sweatpant) are restocked a few times a year. Drop pieces almost never come back.</p><h3>How do your clothes fit?</h3><p>Most of our tops are boxy or oversized on purpose. Each product page says how it fits, and the size guide has measurements.</p><h3>Do you ship internationally?</h3><p>We ship to the US, Canada, the United Kingdom and Australia. Duties are calculated at checkout.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "template": null,
+      "content_html": "<h2>Get in touch</h2><p>Email studio@nightgarage.example or call +1 (510) 555-0187, Tuesday to Saturday, noon to 8 PM Pacific. We answer every email within a day.</p><p>Night Garage, 2140 Halcyon Way, Unit 4, Oakland, CA 94607. Pickups by appointment on drop days only.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "inside-drop-01-afterhours",
+        "title": "Inside Drop 01: Afterhours",
+        "date": "2026-11-06",
+        "tags": [
+          "drops"
+        ],
+        "content_html": "<p>Drop 01 started with a jacket. We wanted a varsity you could wear to a show, not a stadium: wool body, satin sleeves, no patches, no numbers. Four pieces grew around it.</p><h3>The pieces</h3><ul><li>Afterhours Varsity Jacket</li><li>Afterhours Graphic Tee</li><li>Afterhours Heavy Hoodie</li><li>Afterhours Five-Panel</li></ul><h3>The date</h3><p>Friday, December 11, 6 PM Pacific. Sign up for drop alerts on the Drops page.</p>",
+        "image": {
+          "prompt": "Moody detail of bone satin varsity jacket sleeves hanging in a dark garage, single acid-lime fluorescent light edge-lighting the satin, haze, shallow depth of field, no text",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "making-the-box-tee",
+        "title": "Night shift: making the Box Tee",
+        "date": "2026-10-15",
+        "tags": [
+          "process"
+        ],
+        "content_html": "<p>The Box Tee took nine samples. Version one was too long, version four shrank, and version seven had a collar that waved after one wash. Version nine is 300 gsm cotton with a thick rib collar and a boxy cut that hangs right.</p><h3>Why heavyweight</h3><p>Heavier cotton drapes better, lasts longer and doesn't twist in the wash. It costs more to make, so we make fewer.</p>",
+        "image": {
+          "prompt": "A neat stack of folded heavyweight t-shirts in black, bone and acid-lime on a steel workbench in a garage studio at night, a cutting mat and fabric shears beside them, hard flash, no text or labels",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "New in",
+        "type": "url",
+        "value": "/products?sort=newest",
+        "items": []
+      },
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Tees",
+            "type": "category",
+            "value": "tees",
+            "items": [
+              {
+                "name": "Heavyweight Box Tee",
+                "type": "product",
+                "value": "heavyweight-box-tee",
+                "items": []
+              },
+              {
+                "name": "Rib Long Sleeve",
+                "type": "product",
+                "value": "rib-long-sleeve",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Hoodies & Crews",
+            "type": "category",
+            "value": "hoodies-crews",
+            "items": [
+              {
+                "name": "Core Heavyweight Hoodie",
+                "type": "product",
+                "value": "core-heavyweight-hoodie",
+                "items": []
+              },
+              {
+                "name": "Loopback Crewneck",
+                "type": "product",
+                "value": "loopback-crewneck",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Outerwear",
+            "type": "category",
+            "value": "outerwear",
+            "items": [
+              {
+                "name": "Canvas Work Jacket",
+                "type": "product",
+                "value": "canvas-work-jacket",
+                "items": []
+              },
+              {
+                "name": "Reflective Coach Jacket",
+                "type": "product",
+                "value": "reflective-coach-jacket",
+                "items": []
+              }
+            ]
+          },
+          {
+            "name": "Pants & Shorts",
+            "type": "category",
+            "value": "pants-shorts",
+            "items": []
+          },
+          {
+            "name": "Headwear",
+            "type": "category",
+            "value": "headwear",
+            "items": []
+          },
+          {
+            "name": "Accessories",
+            "type": "category",
+            "value": "accessories",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Drop 01",
+        "type": "page",
+        "value": "drops",
+        "items": []
+      },
+      {
+        "name": "Lookbook",
+        "type": "page",
+        "value": "lookbook",
+        "items": []
+      },
+      {
+        "name": "Archive",
+        "type": "category",
+        "value": "archive",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "New in",
+            "type": "url",
+            "value": "/products?sort=newest",
+            "items": []
+          },
+          {
+            "name": "Tees",
+            "type": "category",
+            "value": "tees",
+            "items": []
+          },
+          {
+            "name": "Hoodies & Crews",
+            "type": "category",
+            "value": "hoodies-crews",
+            "items": []
+          },
+          {
+            "name": "Outerwear",
+            "type": "category",
+            "value": "outerwear",
+            "items": []
+          },
+          {
+            "name": "Archive",
+            "type": "category",
+            "value": "archive",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "faq",
+        "items": [
+          {
+            "name": "Size guide",
+            "type": "page",
+            "value": "size-guide",
+            "items": []
+          },
+          {
+            "name": "FAQ",
+            "type": "page",
+            "value": "faq",
+            "items": []
+          },
+          {
+            "name": "Contact",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Night Garage",
+        "type": "page",
+        "value": "about",
+        "items": [
+          {
+            "name": "About",
+            "type": "page",
+            "value": "about",
+            "items": []
+          },
+          {
+            "name": "Drops",
+            "type": "page",
+            "value": "drops",
+            "items": []
+          },
+          {
+            "name": "Lookbook",
+            "type": "page",
+            "value": "lookbook",
+            "items": []
+          },
+          {
+            "name": "Journal",
+            "type": "url",
+            "value": "/blogs/journal",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "prompt": "Wide night shot of an invented skateboarder rolling fast through an empty multi-storey concrete car park, low angle, motion blur on the wheels, on-camera flash freezing the rider, a single strip of acid-lime light along the ceiling, sodium-orange glow in the distance, lots of dark negative space on the left for a headline",
+      "alt": "A skater rolls through an empty car park at night, under one strip of lime light",
+      "size": "1536x1024",
+      "use": "home > hero (video_hero): poster. Also the poster behind a video if one is added later."
+    },
+    {
+      "key": "look_1",
+      "prompt": "Full-length shot of an invented male model in a bone boxy heavyweight t-shirt, black ripstop cargo pants and a washed black six-panel cap, leaning on a chain-link fence at night, flash, sodium light behind",
+      "alt": "The Box Tee in bone with black ripstop cargos and a cap, at a chain-link fence at night",
+      "size": "1024x1024",
+      "use": "home > lookbook (lookbook_grid) tile 1; page.lookbook > look-one (shop_the_look) photo"
+    },
+    {
+      "key": "look_2",
+      "prompt": "Two invented friends in oversized heavyweight hoodies, one black and one acid-lime, sitting on a concrete loading dock at night, one laughing, flash, roll-up garage door behind",
+      "alt": "Two friends in heavyweight hoodies, black and acid lime, laughing on a loading dock",
+      "size": "1024x1024",
+      "use": "home > lookbook tile 2"
+    },
+    {
+      "key": "look_3",
+      "prompt": "Full-length shot of an invented female model in a black reflective coach jacket glowing silver in the flash, black nylon track shorts and a ripstop bucket hat, walking across wet asphalt under sodium street lights",
+      "alt": "The reflective coach jacket flashing silver, with nylon track shorts and a bucket hat",
+      "size": "1024x1024",
+      "use": "home > lookbook tile 3; page.lookbook > look-two (shop_the_look) photo"
+    },
+    {
+      "key": "look_4",
+      "prompt": "Close crop of an invented model's hands adjusting a black six-panel cap, wearing a black crinkle-nylon track jacket, chain-link fence and night city lights behind, shallow depth of field, flash",
+      "alt": "Pulling down a black cap, in the black crinkle-nylon track jacket, at a fence after dark",
+      "size": "1024x1024",
+      "use": "home > lookbook tile 4"
+    },
+    {
+      "key": "about",
+      "prompt": "Inside a small garage studio at night: a rolling rack of black, bone and grey garments, a screen printing press with blank screens, a heat press, concrete floor, the roll-up door half open onto a dark street lit orange, no text anywhere",
+      "alt": "The garage at night: a rack of tees and hoodies, the screen printing press and a heat press",
+      "size": "1536x1024",
+      "use": "the about page: an image block at the top of its content"
+    },
+    {
+      "key": "look_5",
+      "prompt": "Three invented friends in heavyweight hoodies, a work jacket and cargo pants standing on a parking garage rooftop at blue hour, the city skyline blurred behind, candid, wide",
+      "alt": "Three friends in hoodies, a work jacket and cargos on a parking garage roof at blue hour",
+      "size": "1024x1024",
+      "use": "home > lookbook tile 5"
+    }
+  ],
+  "section_content": [
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "poster": {
+            "$image": "hero"
+          },
+          "eyebrow": "Drop 01: Dec 11",
+          "heading": "Made after dark",
+          "cta_label": "Shop new in",
+          "cta_href": "/products?sort=newest",
+          "secondary_label": "Drop 01",
+          "secondary_href": "/pages/drops"
+        },
+        "next-drop": {
+          "products": {
+            "from": "collection",
+            "collection": "drop-01",
+            "limit": 4
+          },
+          "eyebrow": "Next drop",
+          "heading": "Drop 01",
+          "text": "Four pieces, one night. Sign up and we will email you when it goes live.",
+          "image": {
+            "$image": "category/drop-01"
+          },
+          "link_label": "Shop the drop",
+          "link_href": "/categories/drop-01",
+          "tone": "black"
+        },
+        "lookbook": {
+          "tiles": [
+            {
+              "image": {
+                "$image": "look_1"
+              },
+              "caption": "Box Tee + Cargo"
+            },
+            {
+              "image": {
+                "$image": "look_2"
+              },
+              "caption": "Core Hoodie"
+            },
+            {
+              "image": {
+                "$image": "look_3"
+              },
+              "caption": "Coach Jacket"
+            },
+            {
+              "image": {
+                "$image": "look_4"
+              },
+              "caption": "Track Jacket"
+            },
+            {
+              "image": {
+                "$image": "look_5"
+              },
+              "caption": "Rooftop"
+            }
+          ],
+          "products": {
+            "from": "products",
+            "products": [
+              "heavyweight-box-tee",
+              "core-heavyweight-hoodie",
+              "reflective-coach-jacket",
+              "nylon-track-jacket",
+              "canvas-work-jacket"
+            ]
+          },
+          "link_label": "Full lookbook",
+          "link_href": "/pages/lookbook"
+        },
+        "best-sellers": {
+          "promo_image": {
+            "$image": "look_2"
+          },
+          "promo_heading": "Core Hoodie is back",
+          "promo_text": "All three colours, every size.",
+          "promo_link_label": "Shop hoodies",
+          "promo_href": "/categories/hoodies-crews",
+          "promo_position": "after 3"
+        },
+        "statement": {
+          "text": "Made after *dark*. Worn *everywhere*."
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "showcase": {
+          "size_title": "Chest, Length",
+          "size_rows": [
+            {
+              "size": "S",
+              "a": "21.5",
+              "b": "27"
+            },
+            {
+              "size": "M",
+              "a": "22.5",
+              "b": "28"
+            },
+            {
+              "size": "L",
+              "a": "23.5",
+              "b": "29"
+            },
+            {
+              "size": "XL",
+              "a": "24.5",
+              "b": "30"
+            },
+            {
+              "size": "XXL",
+              "a": "25.5",
+              "b": "31"
+            }
+          ],
+          "size_note": "Inches, laid flat. Boxy fit: take your usual size.",
+          "size_page": "size-guide",
+          "points": [
+            {
+              "icon": "truck",
+              "text": "Free US shipping over $150"
+            },
+            {
+              "icon": "return",
+              "text": "30-day returns on core pieces"
+            }
+          ],
+          "panels": [
+            {
+              "title": "Shipping and returns",
+              "body": "Orders ship from Oakland within 2 business days, drop orders within 5; US shipping is $8, free over $150. Return unworn pieces with their tags within 30 days of delivery for a refund; drop pieces can be exchanged for another size within 14 days while stock lasts, but not refunded."
+            },
+            {
+              "title": "Care",
+              "body": "Wash cold, inside out. Hang dry. Heavyweight cotton shrinks a little in a hot dryer."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.drops"
+      ],
+      "sections": {
+        "next-drop": {
+          "products": {
+            "from": "collection",
+            "collection": "drop-01"
+          },
+          "heading": "Drop 01: Afterhours"
+        },
+        "archive": {
+          "products": {
+            "from": "collection",
+            "collection": "archive"
+          },
+          "eyebrow": "Past drops",
+          "heading": "The archive"
+        }
+      }
+    },
+    {
+      "_how": "Hotspot x and y are percent of the photo, in steps of 5. Checked against the generated look_1 and look_3 (2026-11-14): each pin sits on its product. look-two's shorts (y 62) and hat (y 12) from the notes are rounded to 60 and 10.",
+      "templates": [
+        "page.lookbook"
+      ],
+      "sections": {
+        "looks": {
+          "tiles": [
+            {
+              "image": {
+                "$image": "look_1"
+              },
+              "caption": "Box Tee + Cargo"
+            },
+            {
+              "image": {
+                "$image": "look_2"
+              },
+              "caption": "Core Hoodie"
+            },
+            {
+              "image": {
+                "$image": "look_3"
+              },
+              "caption": "Coach Jacket"
+            },
+            {
+              "image": {
+                "$image": "look_4"
+              },
+              "caption": "Track Jacket"
+            },
+            {
+              "image": {
+                "$image": "look_5"
+              },
+              "caption": "Rooftop"
+            }
+          ],
+          "products": {
+            "from": "products",
+            "products": [
+              "heavyweight-box-tee",
+              "core-heavyweight-hoodie",
+              "reflective-coach-jacket",
+              "nylon-track-jacket",
+              "canvas-work-jacket"
+            ]
+          }
+        },
+        "look-one": {
+          "image": {
+            "$image": "look_1"
+          },
+          "products": {
+            "from": "products",
+            "products": [
+              "heavyweight-box-tee",
+              "ripstop-cargo-pant",
+              "night-shift-6-panel"
+            ]
+          }
+        },
+        "look-two": {
+          "image": {
+            "$image": "look_3"
+          },
+          "products": {
+            "from": "products",
+            "products": [
+              "reflective-coach-jacket",
+              "nylon-track-short",
+              "ripstop-bucket-hat"
+            ]
+          }
+        }
+      },
+      "blocks": {
+        "look-one": [
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "heavyweight-box-tee",
+              "x": "50",
+              "y": "30"
+            }
+          },
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "ripstop-cargo-pant",
+              "x": "50",
+              "y": "65"
+            }
+          },
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "night-shift-6-panel",
+              "x": "50",
+              "y": "10"
+            }
+          }
+        ],
+        "look-two": [
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "reflective-coach-jacket",
+              "x": "50",
+              "y": "35"
+            }
+          },
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "nylon-track-short",
+              "x": "50",
+              "y": "60"
+            }
+          },
+          {
+            "type": "hotspot",
+            "props": {
+              "product": "ripstop-bucket-hat",
+              "x": "50",
+              "y": "10"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "_how": "The ticker's first message is the brand announcement from theme_settings_notes (the ticker shows no link labels, so 'Get alerts' has no place). The ticker also shows theme settings' brand.announcement before its own messages: don't set both, or the drop shows twice.",
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "ticker": {
+          "items": [
+            {
+              "text": "Drop 01: Afterhours. Friday Dec 11, 6 PM PT",
+              "link": "/pages/drops"
+            },
+            {
+              "text": "New arrivals",
+              "link": "/products?sort=newest"
+            },
+            {
+              "text": "Shop all",
+              "link": "/products"
+            }
+          ]
+        },
+        "header": {
+          "promos": [
+            {
+              "item": "Shop",
+              "image": {
+                "$image": "look_5"
+              },
+              "heading": "FW26 lookbook",
+              "link_href": "/pages/lookbook"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "theme_settings_notes": "Theme settings (theme/config/settings.json brand): leave the announcement empty, since the header ticker's first message carries it and the ticker shows both; social: leave empty unless the demo has accounts. No logo: the header and footer use the store name.\nThe drop date is Friday 2026-12-11 18:00 Pacific. If the demo screenshots are taken after that, move the 4 drop products' 'Drop date' a few weeks ahead so the countdown shows, with the date in section_content (home hero eyebrow, header ticker).\nhome > hero: video_url stays empty (no video can be generated); with a licensed MP4 in the store's files later, paste its cdn.swell.store link.\nhome_images.about goes at the top of the about page's content.",
+  "theme_settings": {
+    "drop_time_zone": "America/Los_Angeles"
+  }
+}

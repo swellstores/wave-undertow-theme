@@ -1,0 +1,87 @@
+{
+  "$format": 1,
+  "drop": {
+    "$label": "Drops: countdown and release",
+    "$notes": {
+      "coming_soon": "Badge on a product whose drop is still ahead",
+      "on": "When a drop goes live; {date} is filled in (\"Fri, Nov 21, 6:00 PM EST\", or a short date on cards)",
+      "starts_in": "Line above the countdown",
+      "live": "Status once the drop has gone live",
+      "tba": "Status of a drop with no release time yet",
+      "countdown": "The countdown read out (screen readers); {days}, {hours} and {minutes} are filled in",
+      "days": "Unit under the countdown's days",
+      "hours": "Unit under the countdown's hours",
+      "minutes": "Unit under the countdown's minutes",
+      "notify": "Button of the drop alerts sign-up (the store's newsletter)",
+      "before": "Shown instead of the add button on a product whose drop is still ahead; {date} is filled in"
+    },
+    "coming_soon": "Coming soon",
+    "on": "Drops {date}",
+    "starts_in": "Starts in",
+    "live": "Live now",
+    "tba": "Date to be announced",
+    "countdown": "Time left until the drop: {days} days, {hours} hours, {minutes} minutes",
+    "days": {
+      "one": "Day",
+      "other": "Days"
+    },
+    "hours": {
+      "one": "Hour",
+      "other": "Hours"
+    },
+    "minutes": {
+      "one": "Min",
+      "other": "Mins"
+    },
+    "notify": "Get drop alerts",
+    "before": "Available {date}"
+  },
+  "cards": {
+    "$label": "Product cards: badges and sizes",
+    "$notes": {
+      "sale_percent": "Sale badge with the discount; {percent} is filled in",
+      "sizes": "Before a card's sizes (screen readers)",
+      "choose_size": "Card link when the only choice is a size"
+    },
+    "sale_percent": "−{percent}%",
+    "sizes": "Sizes",
+    "choose_size": "Choose size"
+  },
+  "marquee": {
+    "$label": "Marquee",
+    "$notes": {
+      "pause": "Switch that stops the scrolling words (screen readers)"
+    },
+    "pause": "Pause the scrolling text"
+  },
+  "video": {
+    "$label": "Video",
+    "$notes": {
+      "pause": "Switch that stops the background video (screen readers)"
+    },
+    "pause": "Pause the background video"
+  },
+  "lookbook": {
+    "$label": "Lookbook",
+    "$notes": {
+      "look": "A lookbook photo's name when it has no caption (screen readers); {number} is filled in"
+    },
+    "look": "Look {number}"
+  },
+  "size_guide": {
+    "$label": "Size guide",
+    "$notes": {
+      "title": "Size guide fold on a product page",
+      "size": "First column heading of the size table"
+    },
+    "title": "Size guide",
+    "size": "Size"
+  },
+  "nav": {
+    "$label": "Menu panels",
+    "$notes": {
+      "shop_all": "Link to a menu item's own page at the top of its panel; {name} is the item"
+    },
+    "shop_all": "Shop all {name}"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "video_hero",
+      "props": {
+        "cta_label": "Shop now",
+        "cta_href": "/products",
+        "secondary_label": "New arrivals",
+        "secondary_href": "/products?sort=newest",
+        "height": "screen",
+        "position": "bottom left",
+        "heading_size": "huge",
+        "shade": "medium",
+        "pause_control": "show"
+      }
+    },
+    {
+      "id": "categories-band",
+      "type": "marquee",
+      "props": {
+        "source": "categories",
+        "size": "large",
+        "tone": "acid",
+        "outline": "alternate",
+        "separator": "star",
+        "items": [
+          {
+            "text": "New arrivals",
+            "link": "/products?sort=newest"
+          },
+          {
+            "text": "Shop all",
+            "link": "/products"
+          }
+        ],
+        "type": "display",
+        "speed": "medium",
+        "direction": "left",
+        "tilt": "none",
+        "pause_control": "show",
+        "logos": "one colour"
+      }
+    },
+    {
+      "id": "just-dropped",
+      "type": "hover_grid",
+      "props": {
+        "eyebrow": "New in",
+        "heading": "Just dropped",
+        "link_label": "View all",
+        "link_href": "/products?sort=newest",
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 8
+        },
+        "layout": "rail",
+        "columns": "4",
+        "phone_columns": "2",
+        "stagger": "none",
+        "photo": "portrait",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "show",
+        "search_box": "hide",
+        "tone": "page",
+        "promo_position": "first"
+      }
+    },
+    {
+      "id": "next-drop",
+      "type": "drop",
+      "props": {
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 4
+        },
+        "eyebrow": "Next drop",
+        "heading": "Drop 01",
+        "text": "Sign up and we'll email you when it goes live.",
+        "preview": "show",
+        "no_date": "announce",
+        "link_label": "Shop the drop",
+        "link_href": "/products",
+        "signup": "show",
+        "columns": "4",
+        "tone": "black"
+      }
+    },
+    {
+      "id": "lookbook",
+      "type": "lookbook_grid",
+      "props": {
+        "eyebrow": "Lookbook",
+        "heading": "In the wild",
+        "tiles": [
+          {
+            "caption": "Look 01"
+          },
+          {
+            "caption": "Look 02"
+          },
+          {
+            "caption": "Look 03"
+          },
+          {
+            "caption": "Look 04"
+          },
+          {
+            "caption": "Look 05"
+          }
+        ],
+        "layout": "mosaic",
+        "numbers": "show",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "best-sellers",
+      "type": "hover_grid",
+      "props": {
+        "eyebrow": "Most wanted",
+        "heading": "Best sellers",
+        "link_label": "Shop all",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "best_selling",
+          "limit": 8
+        },
+        "columns": "4",
+        "stagger": "offset",
+        "layout": "grid",
+        "phone_columns": "2",
+        "photo": "portrait",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "show",
+        "search_box": "hide",
+        "tone": "page",
+        "promo_position": "first"
+      }
+    },
+    {
+      "id": "statement",
+      "type": "big_statement",
+      "props": {
+        "tone": "page",
+        "text": "Made for the *street*. Worn *everywhere*.",
+        "mark": "acid block",
+        "size": "huge",
+        "align": "left"
+      }
+    }
+  ]
+}

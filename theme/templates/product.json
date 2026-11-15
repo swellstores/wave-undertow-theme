@@ -1,0 +1,94 @@
+{
+  "title": "Product",
+  "sections": [
+    {
+      "id": "showcase",
+      "type": "product_showcase",
+      "props": {
+        "product": "current",
+        "gallery": "grid",
+        "size_title": "Chest, Length, Sleeve",
+        "size_rows": [],
+        "points": [],
+        "description_title": "Description",
+        "details_title": "Details",
+        "panels": []
+      }
+    },
+    {
+      "id": "wear-with",
+      "type": "hover_grid",
+      "props": {
+        "heading": "Wear it with",
+        "link_label": "",
+        "products": {
+          "from": "up_sells",
+          "limit": 8
+        },
+        "layout": "rail",
+        "columns": "4",
+        "link_href": "/products",
+        "phone_columns": "2",
+        "stagger": "none",
+        "photo": "portrait",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "show",
+        "search_box": "hide",
+        "tone": "page",
+        "promo_position": "first"
+      }
+    },
+    {
+      "id": "band",
+      "type": "marquee",
+      "props": {
+        "source": "categories",
+        "size": "medium",
+        "tone": "black",
+        "outline": "none",
+        "separator": "star",
+        "items": [
+          {
+            "text": "New arrivals",
+            "link": "/products?sort=newest"
+          },
+          {
+            "text": "Shop all",
+            "link": "/products"
+          }
+        ],
+        "type": "display",
+        "speed": "medium",
+        "direction": "left",
+        "tilt": "none",
+        "pause_control": "show",
+        "logos": "one colour"
+      }
+    },
+    {
+      "id": "related",
+      "type": "hover_grid",
+      "props": {
+        "heading": "You may also like",
+        "link_label": "",
+        "products": {
+          "from": "related",
+          "limit": 8
+        },
+        "columns": "4",
+        "link_href": "/products",
+        "layout": "grid",
+        "phone_columns": "2",
+        "stagger": "none",
+        "photo": "portrait",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "show",
+        "search_box": "hide",
+        "tone": "page",
+        "promo_position": "first"
+      }
+    }
+  ]
+}

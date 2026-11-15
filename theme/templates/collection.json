@@ -1,0 +1,61 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "heading",
+      "type": "collection_heading",
+      "props": {
+        "collection": "current",
+        "image": "band",
+        "show_description": "show",
+        "show_children": "show"
+      }
+    },
+    {
+      "id": "drop",
+      "type": "drop",
+      "props": {
+        "eyebrow": "Drop",
+        "heading": "",
+        "text": "",
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 4
+        },
+        "no_date": "hide",
+        "preview": "hide",
+        "signup": "show",
+        "link_label": "Shop the drop",
+        "link_href": "/products",
+        "columns": "4",
+        "tone": "black"
+      }
+    },
+    {
+      "id": "products",
+      "type": "hover_grid",
+      "props": {
+        "heading": "",
+        "link_label": "",
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 24
+        },
+        "columns": "4",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "hide",
+        "link_href": "/products",
+        "layout": "grid",
+        "phone_columns": "2",
+        "stagger": "none",
+        "photo": "portrait",
+        "search_box": "hide",
+        "tone": "page",
+        "promo_position": "first"
+      }
+    }
+  ]
+}

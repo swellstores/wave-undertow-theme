@@ -1,0 +1,41 @@
+{
+  "id": "undertow",
+  "name": "Undertow",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A bold theme for streetwear and merch labels that sell in drops",
+  "full_description": "A bold theme for streetwear, sneaker and merch labels that sell in drops: video hero, marquees, drop countdowns from your own data, lookbooks with product pins, hover-swap product walls with sold-out and size states, and a size guide on every product.",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "fashion"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "features": [
+        "drops",
+        "video",
+        "lookbook",
+        "shop_the_look",
+        "size_guide",
+        "quick_add",
+        "swatches",
+        "filters",
+        "mega_menu"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Streetwear and merch labels that launch in drops",
+      "demo_url": "https://night-garage-demo--xm5aekdl.swell.store/__demo"
+    },
+    "apps": []
+  }
+}

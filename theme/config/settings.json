@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "brand": {
+    "favicon": null,
+    "logo_width": 132,
+    "social": []
+  },
+  "tokens": {
+    "--uk-color-bg": "#ffffff",
+    "--uk-color-surface": "#ffffff",
+    "--uk-color-muted-bg": "#f0f0ec",
+    "--uk-color-tile": "#e7e7e2",
+    "--uk-color-ink": "#0b0b0b",
+    "--uk-color-heading": "#000000",
+    "--uk-color-text-muted": "#3d3d3d",
+    "--uk-color-text-subtle": "#595959",
+    "--uk-color-line": "#dcdcd6",
+    "--uk-color-line-strong": "#0b0b0b",
+    "--uk-color-outline": "#0b0b0b",
+    "--uk-color-accent": "#0b0b0b",
+    "--uk-color-accent-strong": "#000000",
+    "--uk-color-accent-soft": "#efffbf",
+    "--uk-color-on-accent": "#ffffff",
+    "--uk-color-on-accent-muted": "#c4c4c4",
+    "--uk-color-accent-text": "#0b0b0b",
+    "--uk-color-highlight": "#c6ff00",
+    "--uk-color-sale": "#d6001c",
+    "--uk-color-success": "#1a7f37",
+    "--uk-font-body": "'Archivo', 'Archivo Fallback', Arial, sans-serif",
+    "--uk-font-heading": "'Oswald', 'Oswald Fallback', Arial, sans-serif",
+    "--uk-font-heading-weight": 700,
+    "--uk-font-accent": "'JetBrains Mono', 'JetBrains Mono Fallback', 'Courier New', monospace",
+    "--uk-radius-sm": 0,
+    "--uk-radius-md": 0,
+    "--uk-radius-lg": 0,
+    "--uk-radius-pill": 0,
+    "--uk-radius-image": 0,
+    "--uk-border-width": 2,
+    "--uk-shadow-raised": "none",
+    "--uk-button-tracking": ".1em",
+    "--uk-type-scale": "display",
+    "--uk-density": "tight",
+    "--uk-width": "full",
+    "--uk-button-fill": "solid",
+    "--uk-button-case": "upper",
+    "--uk-heading-case": "upper",
+    "--uk-eyebrow": "caps",
+    "--uk-card": "flat",
+    "--uk-art": "grain",
+    "--uk-product-image": "portrait",
+    "--uk-product-text": "left",
+    "--uk-motion": "lively",
+    "--uk-heading-leading": 0.95,
+    "--uk-heading-tracking": 0.01,
+    "--uk-text-md": 16,
+    "--uk-text-sm": 14,
+    "--uk-button-height": 52,
+    "--uk-button-padding": 28
+  },
+  "fonts": [
+    {
+      "family": "Oswald",
+      "source": "google",
+      "weights": [400, 700],
+      "faces": [
+        {
+          "subset": "latin",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYjMdZwl.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ],
+      "fallback": { "local": "Arial", "size_adjust": 81.4, "ascent": 146.5, "descent": 35.5, "line_gap": 0 }
+    },
+    {
+      "family": "Archivo",
+      "source": "google",
+      "weights": [400, 700],
+      "faces": [
+        {
+          "subset": "latin",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxKsv4Rn.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ],
+      "fallback": { "local": "Arial", "size_adjust": 102.3, "ascent": 85.8, "descent": 20.5, "line_gap": 0 }
+    },
+    {
+      "family": "JetBrains Mono",
+      "source": "google",
+      "weights": [400, 700],
+      "faces": [
+        {
+          "subset": "latin",
+          "style": "normal",
+          "weight": "400 700",
+          "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+          "range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+        }
+      ],
+      "fallback": { "local": "Courier New", "size_adjust": 100, "ascent": 102, "descent": 30, "line_gap": 0 }
+    }
+  ]
+}
