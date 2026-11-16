@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A bold theme for streetwear and merch labels that sell in drops",
-  "full_description": "A bold theme for streetwear, sneaker and merch labels that sell in drops: video hero, marquees, drop countdowns from your own data, lookbooks with product pins, hover-swap product walls with sold-out and size states, and a size guide on every product.",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
