@@ -41,7 +41,7 @@ export default function CollectionHeading({ t, site, collection, image = 'band',
   const count = typeof c.count === 'number' && t('collection.count') ? t('collection.count', { count: c.count }) : '';
   const kids = show_children !== 'hide' ? (c.children ?? []).filter((k) => k && k.name && k.url) : [];
   const desc = show_description !== 'hide' && Array.isArray(c.description) && c.description.length ? c.description : null;
-  const own = site?.page.kind === 'collection' || site?.page.kind === 'products';
+  const own = site?.page.kind === 'collection';
   const words = (
     <div style={{ display: 'grid', gap: 'clamp(12px, 1.6vw, 20px)', alignContent: 'end' }}>
       <div style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 12, letterSpacing: '.08em', textTransform: 'uppercase' }}>
