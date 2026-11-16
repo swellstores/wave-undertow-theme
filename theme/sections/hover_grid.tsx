@@ -169,7 +169,7 @@ export const styles = `
 
 type Look = {
   t: Translate; site?: SiteInfo; ratio: string; hover: string; sizes: string; sizeName: string; swatches: boolean; tags: string[]; sale: string; quick: boolean;
-  dropAttr: string; zone: string; level: 2 | 3; now: number;
+  dropAttr: string; zone: string; level: 2 | 3; now: number; img: string;
 };
 
 // Badge colors read the section's own ink and paper (--hg-ink, --hg-paper: set on the section before a black band
@@ -214,11 +214,11 @@ function Card({ p, look, priority }: { p: ProductData; look: Look; priority: boo
     <article className={look.hover === 'zoom' ? 'hg-card hg-zoom' : 'hg-card'}>
       <span className="hg-media" style={{ aspectRatio: look.ratio }}>
         {p.image ? (
-          <Image image={p.image} alt="" sizes="(max-width: 600px) 50vw, (max-width: 990px) 33vw, 25vw" priority={priority} />
+          <Image image={p.image} alt="" sizes={look.img} priority={priority} />
         ) : (
           <span style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', color: 'var(--uk-color-text-subtle)' }}><Icon name="bag" size={40} /></span>
         )}
-        {second ? <span className="hg-alt"><Image image={second} alt="" sizes="(max-width: 600px) 50vw, 25vw" /></span> : null}
+        {second ? <span className="hg-alt"><Image image={second} alt="" sizes={look.img} /></span> : null}
         {sold && t('product.sold_out') ? (
           <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', background: 'color-mix(in srgb, var(--uk-color-bg) 45%, transparent)' }}>
             <span style={{ padding: '6px 14px 4px', border: '3px solid var(--uk-color-heading)', background: 'var(--uk-color-bg)', color: 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', transform: 'rotate(-8deg)' }}>{t('product.sold_out')}</span>
@@ -293,6 +293,8 @@ export default function HoverGrid(p: Props) {
     tags: word('card_badge_tags', 'new, limited, restock, exclusive').split(',').map((x) => x.trim().toLowerCase()).filter(Boolean).slice(0, 12),
     sale: ts.sale_badge === 'word' || ts.sale_badge === 'none' ? ts.sale_badge : 'percent', quick: ts.card_quick_add !== false,
     dropAttr: word('drop_attribute', 'Drop date'), zone: word('drop_time_zone', 'UTC').trim() || 'UTC', level: p.heading ? 3 : 2, now: Date.now(),
+    // a card photo's width: 72% of the page (a rail) or half of it less the gap on a phone
+    img: rail ? '(max-width: 600px) calc(72vw - 35px), (max-width: 990px) 43vw, 25vw' : '(max-width: 600px) calc(50vw - 29px), (max-width: 990px) 33vw, 25vw',
   };
   const own = sectionColours(p);
   const black = p.tone === 'black' && !own; // the section's own colors win over its tone
