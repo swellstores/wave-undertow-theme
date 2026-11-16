@@ -36,8 +36,8 @@
           "description": "The product option cards read for sizes and Choose size. An option named Size in another language is found too."
         },
         {
-          "id": "card_swatches", "label": "Colour swatches", "type": "toggle", "default": true,
-          "description": "From the option whose values have swatch colours or images."
+          "id": "card_swatches", "label": "Color swatches", "type": "toggle", "default": true,
+          "description": "From the option whose values have swatch colors or images."
         },
         {
           "id": "card_badge_tags", "label": "Badges from product tags", "type": "text", "default": "new, limited, restock, exclusive",

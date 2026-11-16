@@ -14,8 +14,8 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'link_href', type: 'url', label: 'Link' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'black', 'acid'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

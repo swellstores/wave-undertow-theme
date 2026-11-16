@@ -27,8 +27,8 @@ export const schema = {
     { id: 'layout', type: 'select', label: 'Layout', options: ['mosaic', 'even'], default: 'mosaic' },
     { id: 'numbers', type: 'select', label: 'Tile numbers', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'black'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

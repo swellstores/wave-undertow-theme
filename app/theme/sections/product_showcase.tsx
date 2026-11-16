@@ -3,7 +3,7 @@ import type { ReactElement } from 'react';
 import type { ImageData, PageData, ProductData, SiteInfo, Translate } from 'ui-kit';
 import { AppEmbed, Breadcrumbs, Field, Icon, Image, NewsletterFields, newsletterOpen, Notice, ProductForm, QuickAdd, quickAddable, RichText } from 'ui-kit';
 
-// The product page for apparel and drops. Everything about the product is Swell's: name, photos, price, sizes and colours
+// The product page for apparel and drops. Everything about the product is Swell's: name, photos, price, sizes and colors
 // (sold-out choices stay visible, struck through), stock, description, attributes and category. Photos: a big grid on
 // wide screens (each opens full size), a swipe row on phones; the chosen variant's own photo leads. Beside them, kept in
 // view while the photos scroll: the trail, the name, a sale badge from Swell's two prices, the buy form, the size guide,

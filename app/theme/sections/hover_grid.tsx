@@ -5,7 +5,7 @@ import { FilterForm, Image, Icon, Pagination, Price, QuickAdd, quickAddable, saf
 // A wall of product cards for any list of the store's products: a grid, or a rail that swipes sideways. Each card is
 // Swell's data only: its photo (the second photo on hover and keyboard focus), its name and price, a sale badge from
 // Swell's two prices, "Sold out" stamped across the photo when nothing can be bought, badges from the merchant's own
-// product tags (new, limited, restock…), its colour swatches, the sizes it is made in, and quick add (a product with
+// product tags (new, limited, restock…), its color swatches, the sizes it is made in, and quick add (a product with
 // nothing to choose adds in one click; any other links to its page). A product whose drop date (a product attribute the
 // merchant names) is still ahead says "Coming soon" with the date, and has no add button.
 // The page's own list (a category's, all products' or a search's) also gets its bar: the count, the sort and a Filter
@@ -38,9 +38,9 @@ export const schema = {
     { id: 'promo_href', type: 'url', label: 'Feature tile: link' },
     { id: 'promo_position', type: 'select', label: 'Feature tile: place', options: ['first', 'after 3', 'after 6'], default: 'first' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'black'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -172,8 +172,8 @@ type Look = {
   dropAttr: string; zone: string; level: 2 | 3; now: number;
 };
 
-// Badge colours read the section's own ink and paper (--hg-ink, --hg-paper: set on the section before a black band
-// turns the tokens round inside it), so they read on any background; the sale label is the page's background colour
+// Badge colors read the section's own ink and paper (--hg-ink, --hg-paper: set on the section before a black band
+// turns the tokens round inside it), so they read on any background; the sale label is the page's background color
 // (light on the light palette's red, dark on the dark palette's), as ui-kit's white fails on a light sale red.
 const BADGE_BG: Record<string, string> = { sold: 'var(--hg-ink)', sale: 'var(--uk-color-sale)', tag: 'var(--uk-color-highlight)', soon: 'var(--hg-ink)' };
 const BADGE_FG: Record<string, string> = { sold: 'var(--hg-paper)', sale: 'var(--hg-on-sale)', tag: '#0b0b0b', soon: 'var(--hg-paper)' };
@@ -295,7 +295,7 @@ export default function HoverGrid(p: Props) {
     dropAttr: word('drop_attribute', 'Drop date'), zone: word('drop_time_zone', 'UTC').trim() || 'UTC', level: p.heading ? 3 : 2, now: Date.now(),
   };
   const own = sectionColours(p);
-  const black = p.tone === 'black' && !own; // the section's own colours win over its tone
+  const black = p.tone === 'black' && !own; // the section's own colors win over its tone
   const muted = p.tone === 'muted' && !own;
   const filters = main && p.filters !== 'hide' && (list!.filters.length > 0 || chosen > 0);
   // the chosen filters as links that remove them, shown on the bar (the panel opens over the products only when asked)

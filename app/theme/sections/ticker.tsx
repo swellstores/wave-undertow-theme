@@ -18,10 +18,10 @@ export const schema = {
       default: [],
     },
     { id: 'motion', type: 'select', label: 'Movement', options: ['scroll', 'still'], default: 'scroll' },
-    { id: 'tone', type: 'select', label: 'Colours', options: ['acid', 'black', 'white'], default: 'acid' },
+    { id: 'tone', type: 'select', label: 'Colors', options: ['acid', 'black', 'white'], default: 'acid' },
     { id: 'pause_control', type: 'select', label: 'Pause switch', options: ['show', 'hide'], default: 'show' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 

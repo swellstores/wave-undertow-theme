@@ -27,14 +27,14 @@ export const schema = {
     { id: 'type', type: 'select', label: 'Type', options: ['display', 'mono'], default: 'display' },
     { id: 'outline', type: 'select', label: 'Outlined words', options: ['none', 'alternate', 'all'], default: 'alternate' },
     { id: 'separator', type: 'select', label: 'Between words', options: ['star', 'slash', 'dot', 'dash', 'none'], default: 'star' },
-    { id: 'tone', type: 'select', label: 'Colours', options: ['black', 'acid', 'white'], default: 'black' },
+    { id: 'tone', type: 'select', label: 'Colors', options: ['black', 'acid', 'white'], default: 'black' },
     { id: 'speed', type: 'select', label: 'Speed', options: ['slow', 'medium', 'fast'], default: 'medium' },
     { id: 'direction', type: 'select', label: 'Direction', options: ['left', 'right'], default: 'left' },
     { id: 'tilt', type: 'select', label: 'Tilt', options: ['none', 'up', 'down'], default: 'none' },
     { id: 'logos', type: 'select', label: 'Logos', options: ['one colour', 'as uploaded'], default: 'one colour' },
     { id: 'pause_control', type: 'select', label: 'Pause switch', options: ['show', 'hide'], default: 'show' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
@@ -118,7 +118,7 @@ export default function Marquee({ t, site, source = 'text', items = [], collecti
       {words.map((w, i) => {
         const h = hollow(i);
         const stroke = h ? `max(1px, ${s.max > 60 ? '0.022em' : '0.03em'}) currentColor` : undefined;
-        // a logo: as tall as the words, its own name its alt text; one colour turns it the band's text colour (black or white)
+        // a logo: as tall as the words, its own name its alt text; one color turns it the band's text color (black or white)
         const mark1 = w.logo ? (
           <img src={w.logo.url} alt={copy > 0 ? '' : w.text || w.logo.alt || ''} loading="lazy" style={{ display: 'block', width: 'auto', height: '0.86em', maxWidth: 'none', objectFit: 'contain', filter: logos === 'as uploaded' ? undefined : tone === 'black' ? 'brightness(0) invert(1)' : 'brightness(0)' }} />
         ) : null;

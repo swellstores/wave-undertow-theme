@@ -19,8 +19,8 @@ export const schema = {
     { id: 'photo_side', type: 'select', label: 'Photo', options: ['left', 'right'], default: 'left' },
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'black'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
   blocks: { types: ['hotspot'], max: 8 },
 } as const;

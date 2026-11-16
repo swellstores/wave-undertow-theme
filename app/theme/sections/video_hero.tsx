@@ -25,9 +25,9 @@ export const schema = {
     { id: 'heading_size', type: 'select', label: 'Heading size', options: ['huge', 'large'], default: 'huge' },
     { id: 'shade', type: 'select', label: 'Shade over the video', options: ['medium', 'light', 'strong', 'none'], default: 'medium' },
     { id: 'pause_control', type: 'select', label: 'Pause switch', options: ['show', 'hide'], default: 'show' },
-    { id: 'background_colour', type: 'color', label: 'Background colour (no video or poster)' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Button colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color (no video or poster)' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Button color' },
   ],
 } as const;
 
@@ -95,7 +95,7 @@ export default function VideoHero(p: Props) {
   const own = sectionColours({ text_colour: p.text_colour, accent_colour: p.accent_colour });
   const media = !!(video || poster);
   // a dark stage on every palette, so the header's light words over it read and a video's shade matches; the merchant's
-  // own background (no video or poster) brings its own readable text colour
+  // own background (no video or poster) brings its own readable text color
   const stage = sectionColours(media ? { text_colour: p.text_colour } : { background_colour: p.background_colour, text_colour: p.text_colour });
   const fg = stage?.color ?? '#ffffff';
   const bg = media ? '#000000' : stage?.background ?? '#0b0b0b';

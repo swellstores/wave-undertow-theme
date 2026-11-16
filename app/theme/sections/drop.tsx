@@ -29,9 +29,9 @@ export const schema = {
     { id: 'link_href', type: 'url', label: 'Link (once live)', default: '/products' },
     { id: 'signup', type: 'select', label: 'Drop alerts sign-up (before the release)', options: ['show', 'hide'], default: 'show' },
     { id: 'columns', type: 'select', label: 'Product columns (desktop)', options: ['4', '3', '2'], default: '4' },
-    { id: 'tone', type: 'select', label: 'Band colours', options: ['black', 'acid', 'page'], default: 'black' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'tone', type: 'select', label: 'Band colors', options: ['black', 'acid', 'page'], default: 'black' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
@@ -132,8 +132,8 @@ export default function Drop(p: Props) {
   const minutes = Math.floor((left % 3_600_000) / 60_000);
   const showProducts = items.length > 0 && state !== 'tba' && !(state === 'soon' && preview === 'hide');
   const blur = state === 'soon' && preview === 'blur';
-  // the section's own colours win over its tone; a black or acid band reads its ink and paper on the section, before its
-  // inner boxes turn the tokens round (so badges and the countdown use the band's own two colours on any palette)
+  // the section's own colors win over its tone; a black or acid band reads its ink and paper on the section, before its
+  // inner boxes turn the tokens round (so badges and the countdown use the band's own two colors on any palette)
   const band = sectionColours(p) ? 'own' : tone;
   const black = band === 'black';
   const acid = band === 'acid';
