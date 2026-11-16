@@ -38,7 +38,7 @@
     "theme/sections/email_signup.tsx": "368a70132817a0c7a5481528224a26f982086bbc0cb331a118fa7711ce488fbf",
     "theme/sections/faq.tsx": "6873935bdf3bcc7b88d4256dcf13f405778e85b633bf76fe45b076a3a906c6e0",
     "theme/sections/footer.tsx": "e50dd7457eacdbf2afdb27a15c84eb84eeb02c068592e79dc63953bc8534a26f",
-    "theme/sections/header.tsx": "8565715eda32561c7187b98c866eb7028d471368299aabf64feecf03baae6327",
+    "theme/sections/header.tsx": "8eee061282fadf5a284cf8d6671d253246eac234ac814ebff2c174869029de7b",
     "theme/sections/hover_grid.tsx": "a8183a971eaa61a67f11ef0d66bfd0dc312c1183c864e2965ac69697a9f3f93b",
     "theme/sections/login_form.tsx": "a73a0ead218d61d47b86a4f480986746ae9951bdd358312604052a23dfc645be",
     "theme/sections/lookbook_grid.tsx": "a11187c639398dba883d22b0703ee726ad6be75c38e2c67efab489deab820401",
