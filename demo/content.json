@@ -2926,6 +2926,16 @@
           ]
         }
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "lookbook": {
+          "heading": "In the wild"
+        }
+      }
     }
   ],
   "theme_settings_notes": "Theme settings (theme/config/settings.json brand): leave the announcement empty, since the header ticker's first message carries it and the ticker shows both; social: leave empty unless the demo has accounts. No logo: the header and footer use the store name.\nThe drop date is Friday 2026-12-11 18:00 Pacific. If the demo screenshots are taken after that, move the 4 drop products' 'Drop date' a few weeks ahead so the countdown shows, with the date in section_content (home hero eyebrow, header ticker).\nhome > hero: video_url stays empty (no video can be generated); with a licensed MP4 in the store's files later, paste its cdn.swell.store link.\nhome_images.about goes at the top of the about page's content.",

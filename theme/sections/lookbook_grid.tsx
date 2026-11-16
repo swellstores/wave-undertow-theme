@@ -10,7 +10,7 @@ export const schema = {
   label: 'Lookbook grid',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow', default: 'Lookbook' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'In the wild' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'The latest looks' },
     { id: 'text', type: 'textarea', label: 'Text' },
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'link_href', type: 'url', label: 'Link' },

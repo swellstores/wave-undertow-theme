@@ -95,7 +95,7 @@
       "type": "lookbook_grid",
       "props": {
         "eyebrow": "Lookbook",
-        "heading": "In the wild",
+        "heading": "The latest looks",
         "tiles": [
           {
             "caption": "Look 01"
@@ -149,7 +149,7 @@
       "type": "big_statement",
       "props": {
         "tone": "page",
-        "text": "Made for the *street*. Worn *everywhere*.",
+        "text": "Shop the *latest* arrivals.",
         "mark": "acid block",
         "size": "huge",
         "align": "left"

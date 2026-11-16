@@ -7,7 +7,7 @@ export const schema = {
   label: 'Big statement',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'text', type: 'textarea', label: 'Statement (*words* between asterisks are marked)', default: 'Made for the *street*. Worn *everywhere*.' },
+    { id: 'text', type: 'textarea', label: 'Statement (*words* between asterisks are marked)', default: 'Shop the *latest* arrivals.' },
     { id: 'mark', type: 'select', label: 'Marked words', options: ['acid block', 'outline', 'underline'], default: 'acid block' },
     { id: 'size', type: 'select', label: 'Size', options: ['huge', 'large', 'medium'], default: 'huge' },
     { id: 'align', type: 'select', label: 'Alignment', options: ['left', 'center'], default: 'left' },
