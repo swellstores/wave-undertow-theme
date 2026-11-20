@@ -1,42 +1,42 @@
 {
-  "id": "undertow",
-  "name": "Undertow",
-  "type": "theme",
-  "version": "1.0.2",
-  "description": "A bold theme for streetwear and merch labels that sell in drops",
-  "support_email": "support@swell.is",
-  "documentation_url": "https://developers.swell.is/app-guides/wave",
-  "preview_src": "assets/preview.png",
-  "preview_mobile_src": "assets/preview-mobile.png",
-  "theme": {
-    "storefront": {
-      "app": "wave"
-    },
-    "listing": {
-      "industries": [
-        "fashion"
-      ],
-      "styles": [
-        "bold"
-      ],
-      "features": [
-        "drops",
-        "video",
-        "lookbook",
-        "shop_the_look",
-        "size_guide",
-        "quick_add",
-        "swatches",
-        "filters",
-        "mega_menu"
-      ],
-      "catalog_sizes": [
-        "few",
-        "some"
-      ],
-      "best_for": "Streetwear and merch labels that launch in drops",
-      "demo_url": "https://night-garage-demo--xm5aekdl--preview.swell.store/__demo"
-    },
-    "apps": []
-  }
+	"id": "undertow",
+	"name": "Undertow",
+	"type": "theme",
+	"version": "1.0.3",
+	"description": "A bold theme for streetwear and merch labels that sell in drops",
+	"support_email": "support@swell.is",
+	"documentation_url": "https://developers.swell.is/app-guides/wave",
+	"preview_src": "assets/preview.png",
+	"preview_mobile_src": "assets/preview-mobile.png",
+	"theme": {
+		"storefront": {
+			"app": "wave"
+		},
+		"listing": {
+			"industries": [
+				"fashion"
+			],
+			"styles": [
+				"bold"
+			],
+			"features": [
+				"drops",
+				"video",
+				"lookbook",
+				"shop_the_look",
+				"size_guide",
+				"quick_add",
+				"swatches",
+				"filters",
+				"mega_menu"
+			],
+			"catalog_sizes": [
+				"few",
+				"some"
+			],
+			"best_for": "Streetwear and merch labels that launch in drops",
+			"demo_url": "https://night-garage-demo--xm5aekdl--preview.swell.store/__demo"
+		},
+		"apps": []
+	}
 }
