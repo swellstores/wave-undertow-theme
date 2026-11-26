@@ -128,7 +128,7 @@ export const styles = `
 & .ps-buy .uk-product-info > div:not([data-block]) > [data-block]:empty, & .ps-buy .uk-product-info > div:not([data-block]):not(:has(> [data-block]:not(:empty))) { display: none; }
 & .ps-buy .uk-product-parts { gap: 20px; }
 & .ps-buy .uk-product-trail { margin-bottom: 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-& .ps-buy [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-size: clamp(36px, 4vw, 64px); line-height: .9; overflow-wrap: anywhere; }
+& .ps-buy [data-block-type="product_title"] > .uk-heading { margin: 0; font-size: clamp(36px, 4vw, 64px); line-height: .9; overflow-wrap: anywhere; }
 & .ps-buy [data-block-type="product_title"] > h1.uk-heading { font-size: clamp(40px, 4.6vw, 76px); }
 & .ps-buy [data-block-type="drop_release"] { gap: 22px; }
 & .ps-buy .uk-product-info > [data-block-type="product_price"] ~ :is([data-block-type="variant_picker"], [data-block-type="purchase_options"], [data-block-type="product_quantity"], [data-block-type="add_to_cart"]) { margin-top: -2px; }
