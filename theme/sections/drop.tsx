@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import type { ImageData, ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
-import { Field, Image, Icon, NewsletterFields, newsletterOpen, Notice, Price, QuickAdd, quickAddable, safeUrl, sectionColours, Stars } from 'ui-kit';
+import { CardRating, Field, Image, Icon, NewsletterFields, newsletterOpen, Notice, Price, QuickAdd, quickAddable, safeUrl, sectionColours } from 'ui-kit';
 
 // A product drop: a countdown to the release, the drop's products as "coming soon" cards, then the same cards for sale
 // once the time has passed, and "Sold out" when every one of them is gone. The release time is the merchant's: this
@@ -95,8 +95,10 @@ export const styles = `
 & .dr-card a.dr-name { color: inherit; text-decoration: none; }
 & .dr-card a.dr-name::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 & .dr-card a.dr-name:focus-visible { outline: none; }
-& .dr-stars { display: flex; align-items: center; gap: 6px; margin: -4px 0 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 11px; letter-spacing: .06em; }
-& .dr-stars .uk-stars { color: inherit; }
+& .dr-card > .uk-card-rating { margin: -4px 0 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 11px; line-height: inherit; letter-spacing: .06em; color: inherit; }
+& .dr-card > .uk-card-rating .uk-stars { color: inherit; }
+& .dr-card > .uk-card-rating .uk-stars svg { width: 12px; height: 12px; }
+& .dr-card > .uk-card-rating > .uk-stars + span { opacity: .7; }
 & .dr-card:has(a.dr-name:focus-visible) { outline: 2px solid currentColor; outline-offset: 4px; }
 & .dr-buy { position: relative; z-index: 2; }
 & .dr-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; max-width: 520px; }
@@ -247,13 +249,7 @@ export default function Drop(p: Props) {
                       <Price price={x.price} compare={x.compare_at} labels={{ was: t('product.was'), now: t('product.now') }} />
                       {sold && t('product.sold_out') ? <span className="uk-visually-hidden">{` ${t('product.sold_out')}`}</span> : null}
                     </p>
-                    {x.rating && x.rating.count > 0 ? (
-                      <p className="dr-stars">
-                        <Stars average={x.rating.average} size={12} />
-                        <span aria-hidden="true" style={{ opacity: 0.7 }}>{`(${x.rating.count})`}</span>
-                        {t('product.rated') ? <span className="uk-visually-hidden">{t('product.rated', { average: Math.round(x.rating.average * 10) / 10, count: x.rating.count })}</span> : null}
-                      </p>
-                    ) : null}
+                    <CardRating rating={x.rating} label={(average, count) => t('product.rated', { average, count })} />
                     {state === 'live' && !sold ? (
                       <div className="dr-buy">
                         {quickAddable(x) ? <QuickAdd product={x} labels={{ add: t('product.quick_add'), choose: t('product.choose') }} full variant="primary" /> : (

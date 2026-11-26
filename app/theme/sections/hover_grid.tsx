@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import type { ImageData, ProductData, ProductList, ProductOption, SiteInfo, Translate } from 'ui-kit';
-import { FilterForm, Image, Icon, Pagination, Price, QuickAdd, quickAddable, safeUrl, SearchBox, sectionColours, SortSelect, Stars, SwatchDot } from 'ui-kit';
+import { CardRating, FilterForm, Image, Icon, Pagination, Price, QuickAdd, quickAddable, safeUrl, SearchBox, sectionColours, SortSelect, SwatchDot } from 'ui-kit';
 
 // A wall of product cards for any list of the store's products: a grid, or a rail that swipes sideways. Each card is
 // Swell's data only: its photo (the second photo on hover and keyboard focus), its name and price, its rating (a
@@ -115,8 +115,9 @@ export const styles = `
 & .hg-card { position: relative; isolation: isolate; display: grid; grid-template-rows: auto 1fr; gap: 12px; height: 100%; }
 & .hg-info { display: flex; flex-direction: column; gap: 6px; }
 & .hg-info > .hg-buy { margin-top: auto; padding-top: 4px; }
-& .hg-stars { display: flex; align-items: center; gap: 6px; margin: 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 11px; letter-spacing: .06em; color: var(--uk-color-text-muted); }
-& .hg-stars .uk-stars { color: var(--uk-color-ink); }
+& .hg-info > .uk-card-rating { margin: 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 11px; line-height: inherit; letter-spacing: .06em; }
+& .hg-info > .uk-card-rating .uk-stars { color: var(--uk-color-ink); }
+& .hg-info > .uk-card-rating .uk-stars svg { width: 12px; height: 12px; }
 & .hg-media { position: relative; display: block; overflow: hidden; background: var(--uk-color-tile); }
 & .hg-media > img, & .hg-alt > img { width: 100%; height: 100%; object-fit: cover; }
 & .hg-alt { position: absolute; inset: 0; opacity: 0; }
@@ -197,20 +198,6 @@ function CardName({ p, level }: { p: ProductData; level: 2 | 3 }) {
     : <h2 className="hg-name" style={{ margin: look.margin, fontFamily: look.fontFamily, fontSize: look.fontSize, fontWeight: look.fontWeight, lineHeight: look.lineHeight, letterSpacing: look.letterSpacing, textTransform: look.textTransform, color: look.color, display: look.display, WebkitLineClamp: look.WebkitLineClamp, WebkitBoxOrient: look.WebkitBoxOrient, overflow: look.overflow }}>{link}</h2>;
 }
 
-// A reviews app's rating (product.rating): five stars and the count, read out as one line; nothing without a rating.
-function CardStars({ p, t }: { p: ProductData; t: Translate }) {
-  const r = p.rating;
-  if (!r || !(r.count > 0)) return null;
-  const words = t('product.rated', { average: Math.round(r.average * 10) / 10, count: r.count });
-  return (
-    <p className="hg-stars">
-      <Stars average={r.average} size={12} />
-      <span aria-hidden="true">{`(${r.count})`}</span>
-      {words ? <span className="uk-visually-hidden">{words}</span> : null}
-    </p>
-  );
-}
-
 function Card({ p, look, priority }: { p: ProductData; look: Look; priority: boolean }) {
   const { t } = look;
   const sold = !!p.price && !p.available;
@@ -254,7 +241,7 @@ function Card({ p, look, priority }: { p: ProductData; look: Look; priority: boo
           {sold && t('product.sold_out') ? <span className="uk-visually-hidden">{t('product.sold_out')}</span> : null}
           {soon && dropAt !== null && t('drop.on') ? <span style={{ color: 'var(--uk-color-text-muted)' }}>{t('drop.on', { date: shortDate(dropAt, look.site?.locale, look.zone) })}</span> : null}
         </p>
-        <CardStars p={p} t={t} />
+        <CardRating rating={p.rating} label={(average, count) => t('product.rated', { average, count })} />
         {values.length && t('cards.sizes') ? (
           <p className="hg-sizes" style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>
             <span className="uk-visually-hidden">{`${t('cards.sizes')}: `}</span>

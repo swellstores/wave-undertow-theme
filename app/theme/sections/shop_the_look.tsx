@@ -72,7 +72,7 @@ export default function ShopTheLook({ t, image, eyebrow, heading, text, products
             {heading ? <h2 className="uk-heading" style={{ margin: 0, fontSize: 'clamp(40px, 5.6vw, 92px)', lineHeight: 0.88, color: 'inherit' }}>{heading}</h2> : null}
             {text ? <p style={{ margin: 0, maxWidth: 480, fontSize: 'var(--uk-text-md)', lineHeight: 1.55, opacity: 0.86 }}>{text}</p> : null}
             {hasProducts ? (
-              <SellList list={products} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
+              <SellList list={products} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: (average, count) => t('product.rated', { average, count }) }} />
             ) : null}
             {to.link ? <p style={{ margin: 0 }}><a className="uk-button uk-button--primary" href={to.link}>{link_label}</a></p> : null}
           </div>

@@ -153,9 +153,9 @@ export const styles = `
 & .ps-buy .uk-product-rows .uk-disclosure > :not(summary) { margin: 0; padding: 0 0 18px; }
 & .ps-guide[open] > summary .uk-icon:last-child { transform: rotate(180deg); }
 & .ps-panel > div { padding: 0 0 18px; color: var(--uk-color-text-muted); }
-& .ps-buy [data-block-type="promises"] ul { gap: 10px !important; padding: 0 !important; background: none !important; color: inherit !important; }
-& .ps-buy [data-block-type="promises"] li > span { place-items: center; width: 28px; height: 28px; background: var(--uk-color-highlight); color: var(--uk-color-ink) !important; }
-& .ps-buy [data-block-type="promises"] li svg { width: 16px; height: 16px; }
+& .ps-buy .uk-promises { gap: 10px; padding: 0; background: none; color: inherit; }
+& .ps-buy .uk-promise-icon { place-items: center; width: 28px; height: 28px; background: var(--uk-color-highlight); color: var(--uk-color-ink); }
+& .ps-buy .uk-promise-icon svg { width: 16px; height: 16px; }
 & .ps-guide table { width: 100%; border-collapse: collapse; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 13px; text-align: left; }
 & .ps-guide th, & .ps-guide td { padding: 9px 8px; border-bottom: 1px solid var(--uk-color-line); white-space: nowrap; }
 & .ps-guide thead th { border-bottom: 2px solid var(--uk-color-heading); color: var(--uk-color-heading); letter-spacing: .1em; text-transform: uppercase; font-size: 11px; }
