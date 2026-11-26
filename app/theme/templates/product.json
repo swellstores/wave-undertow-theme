@@ -6,14 +6,82 @@
       "type": "product_showcase",
       "props": {
         "product": "current",
-        "gallery": "grid",
-        "size_title": "Chest, Length, Sleeve",
-        "size_rows": [],
-        "points": [],
-        "description_title": "Description",
-        "details_title": "Details",
-        "panels": []
-      }
+        "gallery": "grid"
+      },
+      "blocks": [
+        {
+          "id": "product_breadcrumbs",
+          "type": "product_breadcrumbs",
+          "props": {}
+        },
+        {
+          "id": "product_badges",
+          "type": "product_badges",
+          "props": {}
+        },
+        {
+          "id": "product_title",
+          "type": "product_title",
+          "props": {}
+        },
+        {
+          "id": "drop_release",
+          "type": "drop_release",
+          "props": {}
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_options",
+          "type": "purchase_options",
+          "props": {}
+        },
+        {
+          "id": "product_quantity",
+          "type": "product_quantity",
+          "props": {}
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "size_guide",
+          "type": "size_guide",
+          "props": {
+            "size_title": "Chest, Length, Sleeve",
+            "size_rows": []
+          }
+        },
+        {
+          "id": "restock_alert",
+          "type": "restock_alert",
+          "props": {}
+        },
+        {
+          "id": "description_panel",
+          "type": "description_panel",
+          "props": {
+            "title": "Description"
+          }
+        },
+        {
+          "id": "details_panel",
+          "type": "details_panel",
+          "props": {
+            "title": "Details"
+          }
+        }
+      ]
     },
     {
       "id": "wear-with",

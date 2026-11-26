@@ -2684,54 +2684,142 @@
       ],
       "sections": {
         "showcase": {
-          "size_title": "Chest, Length",
-          "size_rows": [
+          "_blocks": [
             {
-              "size": "S",
-              "a": "21.5",
-              "b": "27"
+              "id": "product_breadcrumbs",
+              "type": "product_breadcrumbs",
+              "props": {}
             },
             {
-              "size": "M",
-              "a": "22.5",
-              "b": "28"
+              "id": "product_badges",
+              "type": "product_badges",
+              "props": {}
             },
             {
-              "size": "L",
-              "a": "23.5",
-              "b": "29"
+              "id": "product_title",
+              "type": "product_title",
+              "props": {}
             },
             {
-              "size": "XL",
-              "a": "24.5",
-              "b": "30"
+              "id": "drop_release",
+              "type": "drop_release",
+              "props": {}
             },
             {
-              "size": "XXL",
-              "a": "25.5",
-              "b": "31"
-            }
-          ],
-          "size_note": "Inches, laid flat. Boxy fit: take your usual size.",
-          "size_page": "size-guide",
-          "points": [
-            {
-              "icon": "truck",
-              "text": "Free US shipping over $150"
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
             },
             {
-              "icon": "return",
-              "text": "30-day returns on core pieces"
-            }
-          ],
-          "panels": [
-            {
-              "title": "Shipping and returns",
-              "body": "Orders ship from Oakland within 2 business days, drop orders within 5; US shipping is $8, free over $150. Return unworn pieces with their tags within 30 days of delivery for a refund; drop pieces can be exchanged for another size within 14 days while stock lasts, but not refunded."
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
             },
             {
-              "title": "Care",
-              "body": "Wash cold, inside out. Hang dry. Heavyweight cotton shrinks a little in a hot dryer."
+              "id": "purchase_options",
+              "type": "purchase_options",
+              "props": {}
+            },
+            {
+              "id": "product_quantity",
+              "type": "product_quantity",
+              "props": {}
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "size_guide",
+              "type": "size_guide",
+              "props": {
+                "size_title": "Chest, Length",
+                "size_rows": [
+                  {
+                    "size": "S",
+                    "a": "21.5",
+                    "b": "27"
+                  },
+                  {
+                    "size": "M",
+                    "a": "22.5",
+                    "b": "28"
+                  },
+                  {
+                    "size": "L",
+                    "a": "23.5",
+                    "b": "29"
+                  },
+                  {
+                    "size": "XL",
+                    "a": "24.5",
+                    "b": "30"
+                  },
+                  {
+                    "size": "XXL",
+                    "a": "25.5",
+                    "b": "31"
+                  }
+                ],
+                "size_note": "Inches, laid flat. Boxy fit: take your usual size.",
+                "size_page": "size-guide"
+              }
+            },
+            {
+              "id": "restock_alert",
+              "type": "restock_alert",
+              "props": {}
+            },
+            {
+              "id": "promises",
+              "type": "promises",
+              "props": {
+                "points": [
+                  {
+                    "icon": "truck",
+                    "text": "Free US shipping over $150"
+                  },
+                  {
+                    "icon": "return",
+                    "text": "30-day returns on core pieces"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "description_panel",
+              "type": "description_panel",
+              "props": {
+                "title": "Description"
+              }
+            },
+            {
+              "id": "details_panel",
+              "type": "details_panel",
+              "props": {
+                "title": "Details"
+              }
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Shipping and returns",
+                "text": "Orders ship from Oakland within 2 business days, drop orders within 5; US shipping is $8, free over $150. Return unworn pieces with their tags within 30 days of delivery for a refund; drop pieces can be exchanged for another size within 14 days while stock lasts, but not refunded.",
+                "policies": "hide",
+                "open": "closed"
+              }
+            },
+            {
+              "id": "collapsible_row_2",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Care",
+                "text": "Wash cold, inside out. Hang dry. Heavyweight cotton shrinks a little in a hot dryer.",
+                "policies": "hide",
+                "open": "closed"
+              }
             }
           ]
         }
