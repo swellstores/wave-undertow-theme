@@ -19,8 +19,8 @@ import { Icon, Image, pricesHiddenFor, ProductInfo, QuickAdd, quickAddable } fro
 //   The theme's own settings (site.theme_settings): the quantity box (the Quantity block shows only with it on), the
 //   phone buy bar, the sale badge, the drop date's attribute and time zone, and the buy button before a release. The buy
 //   box holds under a sticky header (ui-kit's --uk-header-sticky: the header's height while it sticks, else 0). The
-//   retired fields are what blocks hold now; a template from before blocks gets the default blocks and its old values
-//   for them are not shown.
+//   retired fields are what blocks hold now; a template from before blocks gets the default blocks with its old values
+//   carried into them (migrate).
 export const schema = {
   label: 'Product showcase',
   fields: [
@@ -72,6 +72,14 @@ export const schema = {
       { type: 'restock_alert' }, { type: 'description_panel', props: { title: 'Description' } }, { type: 'details_panel', props: { title: 'Details' } },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'size_guide', props: { size_title: 'size_title', size_rows: 'size_rows', size_note: 'size_note', size_image: 'size_image', size_page: 'size_page' } },
+      { block: 'restock_alert', props: { restock_app: 'restock_app', restock_block: 'restock_block' } },
+      { add: 'promises', props: { points: 'points' }, after: 'restock_alert' },
+      { block: 'description_panel', props: { title: 'description_title' } },
+      { block: 'details_panel', props: { title: 'details_title' } },
+      { add: 'collapsible_row', items: 'panels', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, after: 'details_panel' },
+    ],
   },
 } as const;
 
@@ -119,7 +127,7 @@ export const styles = `
 & .ps-buy .uk-product-info > div:not([data-block]):not(.uk-product-rows) { display: grid; gap: 12px; }
 & .ps-buy .uk-product-info > div:not([data-block]) > [data-block]:empty, & .ps-buy .uk-product-info > div:not([data-block]):not(:has(> [data-block]:not(:empty))) { display: none; }
 & .ps-buy .uk-product-parts { gap: 20px; }
-& .ps-buy [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+& .ps-buy .uk-product-trail { margin-bottom: 0; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 & .ps-buy [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-size: clamp(36px, 4vw, 64px); line-height: .9; overflow-wrap: anywhere; }
 & .ps-buy [data-block-type="product_title"] > h1.uk-heading { font-size: clamp(40px, 4.6vw, 76px); }
 & .ps-buy [data-block-type="drop_release"] { gap: 22px; }
