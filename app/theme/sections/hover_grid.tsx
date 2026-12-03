@@ -169,6 +169,7 @@ export const styles = `
   & .hg-grid { grid-template-columns: repeat(var(--hg-cols-sm), minmax(0, 1fr)); column-gap: 10px; }
   & .hg-rail { grid-auto-columns: 72%; }
 }
+@media (hover:none){& .hg-alt{display:none}}
 `;
 
 type Look = {
