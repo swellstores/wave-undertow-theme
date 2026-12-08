@@ -15,3 +15,5 @@ Undertow is a loud theme for streetwear, sneaker and merch labels that sell in d
 **Motion with an off switch.** Everything that loops has a pause switch, and all motion stops for shoppers who ask for less. Colors meet contrast guidelines, fonts load without shifting the page, and menus, search, filters, the size guide and quick add work as plain links and forms.
 
 **Good to know.** Swell can't lock a product until a set time, so the countdown is a display: keep drop products inactive until release, by hand or with an app that activates them on time. The countdown is worked out when the page is made, so it can run a minute or two behind. Cards can't pick a size, so quick add sends sized products to their page, and the phone buy bar doesn't carry the chosen size. Back-in-stock alerts need an app; the product page has a place for its widget. The hero video must be an MP4 in your store's files. There are no stock counters, reviews, photo zoom or quick view.
+
+**Free and open source.** Undertow costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-undertow-theme) under the MIT license.
