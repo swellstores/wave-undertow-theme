@@ -14,15 +14,15 @@ export const schema = {
   fields: [
     { id: 'source', type: 'select', label: 'Words', options: ['text', 'categories', 'announcement', 'store name'], default: 'text' },
     {
-      id: 'items', type: 'list', label: 'Words (text)', max: 12,
+      id: 'items', type: 'list', label: 'Text words', help: 'Used when the words come from text.', max: 12,
       item: [
-        { id: 'text', type: 'text', label: 'Text (a logo\'s name, with a logo)' },
-        { id: 'image', type: 'image', label: 'Logo (instead of the text)' },
+        { id: 'text', type: 'text', label: 'Text', help: 'With a logo, use the logo\'s name.' },
+        { id: 'image', type: 'image', label: 'Logo', help: 'Shown instead of the text.' },
         { id: 'link', type: 'url', label: 'Link' },
       ],
       default: [{ text: 'New arrivals', link: '/products?sort=newest' }, { text: 'Shop all', link: '/products' }],
     },
-    { id: 'collections', type: 'collection_list', label: 'Categories (categories)', max: 12, default: { from: 'top', limit: 8 } },
+    { id: 'collections', type: 'collection_list', label: 'Categories', help: 'Categories shown in the band.', max: 12, default: { from: 'top', limit: 8 } },
     { id: 'size', type: 'select', label: 'Size', options: ['ticker', 'medium', 'large', 'huge'], default: 'large' },
     { id: 'type', type: 'select', label: 'Type', options: ['display', 'mono'], default: 'display' },
     { id: 'outline', type: 'select', label: 'Outlined words', options: ['none', 'alternate', 'all'], default: 'alternate' },

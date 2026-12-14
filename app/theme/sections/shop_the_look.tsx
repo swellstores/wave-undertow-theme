@@ -16,7 +16,7 @@ export const schema = {
     { id: 'products', type: 'product_list', label: 'Products in the look', max: 6 },
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'link_href', type: 'url', label: 'Link' },
-    { id: 'photo_side', type: 'select', label: 'Photo', options: ['left', 'right'], default: 'left' },
+    { id: 'photo_side', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['portrait', 'square', 'landscape'], default: 'portrait' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'black'], default: 'muted' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

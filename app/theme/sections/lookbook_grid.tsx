@@ -19,11 +19,11 @@ export const schema = {
       item: [
         { id: 'image', type: 'image', label: 'Photo' },
         { id: 'caption', type: 'text', label: 'Caption' },
-        { id: 'link', type: 'url', label: 'Link (empty: its product)' },
+        { id: 'link', type: 'url', label: 'Link', help: 'Leave empty to link to its product.' },
       ],
       default: [{ caption: 'Look 01' }, { caption: 'Look 02' }, { caption: 'Look 03' }, { caption: 'Look 04' }, { caption: 'Look 05' }],
     },
-    { id: 'products', type: 'product_list', label: 'Products in the looks (in photo order)', max: 8 },
+    { id: 'products', type: 'product_list', label: 'Products in the looks', help: 'List them in photo order.', max: 8 },
     { id: 'layout', type: 'select', label: 'Layout', options: ['mosaic', 'even'], default: 'mosaic' },
     { id: 'numbers', type: 'select', label: 'Tile numbers', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'black'], default: 'page' },

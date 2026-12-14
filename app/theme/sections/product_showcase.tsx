@@ -25,7 +25,7 @@ export const schema = {
   label: 'Product showcase',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'gallery', type: 'select', label: 'Photos (wide screens)', options: ['grid', 'stack', 'single'], default: 'grid' },
+    { id: 'gallery', type: 'select', label: 'Photos', help: 'For wide screens.', options: ['grid', 'stack', 'single'], default: 'grid' },
     { id: 'time_zone', type: 'text', label: 'Drop dates\' time zone (now a theme setting)', retired: true },
     { id: 'size_title', type: 'text', label: 'Size guide: columns after the size (comma-separated)', retired: true },
     {

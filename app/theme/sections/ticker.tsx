@@ -10,7 +10,7 @@ export const schema = {
   label: 'Ticker',
   fields: [
     {
-      id: 'items', type: 'list', label: 'Messages (after the store-wide announcement)', max: 8,
+      id: 'items', type: 'list', label: 'Messages', help: 'Shown after the store-wide announcement.', max: 8,
       item: [
         { id: 'text', type: 'text', label: 'Text' },
         { id: 'link', type: 'url', label: 'Link' },

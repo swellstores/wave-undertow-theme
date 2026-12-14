@@ -7,8 +7,8 @@ export const schema = {
   label: 'Back in stock',
   icon: 'package',
   fields: [
-    { id: 'restock_app', type: 'text', label: 'Back in stock app (its id)' },
-    { id: 'restock_block', type: 'text', label: 'Back in stock widget (its id)' },
+    { id: 'restock_app', type: 'text', label: 'Back in stock app', help: 'Enter the app\'s id.' },
+    { id: 'restock_block', type: 'text', label: 'Back in stock widget', help: 'Enter the widget\'s id.' },
   ],
 } as const;
 

@@ -6,7 +6,7 @@ import { sectionProduct } from 'ui-kit';
 export const schema = {
   label: 'Details panel',
   icon: 'list',
-  fields: [{ id: 'title', type: 'text', label: 'Title (the product\'s attributes)', default: 'Details' }],
+  fields: [{ id: 'title', type: 'text', label: 'Title', help: 'Heads the product\'s attributes.', default: 'Details' }],
 } as const;
 
 type Props = { site?: SiteInfo; section?: SectionContext; title?: string };

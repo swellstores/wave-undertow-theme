@@ -21,7 +21,7 @@ export const schema = {
     { id: 'menu', type: 'menu', label: 'Menu', default: 'main_menu' },
     { id: 'layout', type: 'select', label: 'Logo', options: ['left', 'center'], default: 'left' },
     { id: 'over_hero', type: 'select', label: 'Over the home page\'s first section', options: ['yes', 'no'], default: 'yes' },
-    { id: 'logo_light', type: 'image', label: 'Light logo (over the hero)' },
+    { id: 'logo_light', type: 'image', label: 'Light logo', help: 'Shown over the hero.' },
     {
       id: 'promos', type: 'list', label: 'Photo tiles in menu panels', max: 6,
       item: [

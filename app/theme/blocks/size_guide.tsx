@@ -8,7 +8,7 @@ export const schema = {
   label: 'Size guide',
   icon: 'list',
   fields: [
-    { id: 'size_title', type: 'text', label: 'Columns after the size (comma-separated)', default: 'Chest, Length, Sleeve' },
+    { id: 'size_title', type: 'text', label: 'Columns after the size', help: 'Separate names with commas.', default: 'Chest, Length, Sleeve' },
     {
       id: 'size_rows', type: 'list', label: 'Rows', max: 12,
       item: [
@@ -20,7 +20,7 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'size_note', type: 'text', label: 'Note (units, fit, the model\'s size)' },
+    { id: 'size_note', type: 'text', label: 'Note', help: 'For example, units, fit, or the model\'s size.' },
     { id: 'size_image', type: 'image', label: 'Measuring photo' },
     { id: 'size_page', type: 'content_page', label: 'A page\'s text' },
   ],
