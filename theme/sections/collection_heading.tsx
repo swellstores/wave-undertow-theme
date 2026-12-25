@@ -17,10 +17,10 @@ export const schema = {
 type Props = { t: Translate; site?: SiteInfo; collection?: CollectionData | null; image?: string; show_description?: string; show_children?: string };
 
 // A heading's size, never wider than the page: the size asked for, or less when its longest word would not fit the
-// container (about .62em a capital in the display face, generously).
+// container (about .62em a capital in the display face, generously). Never under 30px: a longer word breaks instead.
 const fit = (text: string, size: string) => {
   const longest = Math.max(4, ...String(text).split(/\s+/).map((w) => w.length));
-  return `min(${size}, calc((100vw - 2 * var(--uk-gutter)) / ${(longest * 0.62).toFixed(2)}))`;
+  return `max(30px, min(${size}, calc((100vw - 2 * var(--uk-gutter)) / ${(longest * 0.62).toFixed(2)})))`;
 };
 
 export const styles = `
@@ -48,9 +48,9 @@ export default function CollectionHeading({ t, site, collection, image = 'band',
         <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, c.parent, { name: c.name, url: c.url }]} label={t('navigation.breadcrumb')} />
       </div>
       {own ? (
-        <h1 className="uk-heading" style={{ margin: 0, fontSize: fit(c.name, 'clamp(48px, 11vw, 184px)'), lineHeight: 0.84, color: 'inherit' }}>{c.name}</h1>
+        <h1 className="uk-heading" style={{ margin: 0, overflowWrap: 'anywhere', fontSize: fit(c.name, 'clamp(48px, 11vw, 184px)'), lineHeight: 0.84, color: 'inherit' }}>{c.name}</h1>
       ) : (
-        <h2 className="uk-heading" style={{ margin: 0, fontSize: fit(c.name, 'clamp(40px, 8vw, 136px)'), lineHeight: 0.84, color: 'inherit' }}>{c.name}</h2>
+        <h2 className="uk-heading" style={{ margin: 0, overflowWrap: 'anywhere', fontSize: fit(c.name, 'clamp(40px, 8vw, 136px)'), lineHeight: 0.84, color: 'inherit' }}>{c.name}</h2>
       )}
       {count ? <p style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 12, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase' }}>{count}</p> : null}
       {desc ? <div className="ch-desc" style={{ maxWidth: 620, fontSize: 'var(--uk-text-md)', lineHeight: 1.55, opacity: 0.88 }}><RichText value={desc} /></div> : null}

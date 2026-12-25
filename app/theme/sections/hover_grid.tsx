@@ -108,7 +108,8 @@ export const styles = `
 & .hg-rail > li { scroll-snap-align: start; }
 & .hg-grid > .hg-promo { grid-column: span 2; }
 & .hg-dense { grid-auto-flow: row dense; }
-& .hg-promo-tile { position: relative; display: grid; align-content: end; height: 100%; min-height: 100%; overflow: hidden; padding: clamp(16px, 2vw, 28px); background: var(--uk-color-heading); color: var(--uk-color-bg); text-decoration: none; isolation: isolate; }
+& .hg-promo-tile { position: relative; display: grid; align-content: end; height: 100%; min-height: clamp(260px, 24vw, 420px); overflow: hidden; padding: clamp(16px, 2vw, 28px); background: var(--uk-color-heading); color: var(--uk-color-bg); text-decoration: none; isolation: isolate; }
+& .hg-promo-tile--photo { background: var(--hg-on-acid); color: var(--hg-on-photo); }
 & .hg-promo-tile .uk-media { position: absolute; inset: 0; z-index: -1; border-radius: 0; }
 & .hg-promo-tile .uk-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--hg-shade) 70%, transparent), transparent 70%); }
 & .hg-promo-tile:focus-visible { outline: 3px solid var(--uk-color-highlight); outline-offset: -3px; }
@@ -167,6 +168,7 @@ export const styles = `
 }
 @media (max-width: 600px) {
   & .hg-grid { grid-template-columns: repeat(var(--hg-cols-sm), minmax(0, 1fr)); column-gap: 10px; }
+  & .hg-grid > .hg-promo { grid-column: 1 / -1; }
   & .hg-rail { grid-auto-columns: 72%; }
 }
 @media (hover:none){& .hg-alt{display:none}}
@@ -327,13 +329,13 @@ export default function HoverGrid(p: Props) {
       {tile.photo ? <span className="uk-media"><Image image={tile.photo} alt="" sizes="(max-width: 600px) 100vw, 50vw" /></span> : null}
       {p.promo_heading ? <span className="uk-title" style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(30px, 3.6vw, 60px)', fontWeight: 700, lineHeight: 0.9, textTransform: 'uppercase' }}>{p.promo_heading}</span> : null}
       {p.promo_text ? <span style={{ display: 'block', maxWidth: 420, marginTop: 10, fontSize: 'var(--uk-text-sm)', lineHeight: 1.45 }}>{p.promo_text}</span> : null}
-      {p.promo_link_label ? <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, marginTop: 16, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 12, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-highlight)' }}>{p.promo_link_label}<Icon name="arrow" size={16} /></span> : null}
+      {p.promo_link_label ? <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, marginTop: 16, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 12, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: tile.photo || (!black && !own) ? 'var(--uk-color-highlight)' : 'inherit' }}>{p.promo_link_label}<Icon name="arrow" size={16} /></span> : null}
     </>
   );
   const promo = p.promo_heading || tile.photo ? (
     tile.href
-      ? <a className="hg-promo-tile" href={tile.href} style={{ '--hg-shade': '#000000', minHeight: rail ? 'clamp(360px, 36vw, 560px)' : undefined }}>{promoBody}</a>
-      : <div className="hg-promo-tile" style={{ '--hg-shade': '#000000', minHeight: rail ? 'clamp(360px, 36vw, 560px)' : undefined }}>{promoBody}</div>
+      ? <a className={tile.photo ? 'hg-promo-tile hg-promo-tile--photo' : 'hg-promo-tile'} href={tile.href} style={{ '--hg-shade': '#000000', minHeight: rail ? 'clamp(360px, 36vw, 560px)' : undefined }}>{promoBody}</a>
+      : <div className={tile.photo ? 'hg-promo-tile hg-promo-tile--photo' : 'hg-promo-tile'} style={{ '--hg-shade': '#000000', minHeight: rail ? 'clamp(360px, 36vw, 560px)' : undefined }}>{promoBody}</div>
   ) : null;
   return (
     <section
@@ -342,7 +344,7 @@ export default function HoverGrid(p: Props) {
         padding: `${head || main ? 'var(--uk-section-sm)' : 'var(--uk-space-6)'} 0 var(--uk-section-sm)`, background: black ? 'var(--uk-color-heading)' : muted ? 'var(--uk-color-muted-bg)' : undefined,
         color: black ? 'var(--uk-color-bg)' : undefined, ...sectionColours(p),
         // the section's ink and paper, read here before a black band turns the tokens round on its inner box
-        '--hg-ink': black ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)', '--hg-paper': black ? 'var(--uk-color-heading)' : 'var(--uk-color-bg)', '--hg-on-sale': 'var(--uk-color-bg)', '--hg-on-acid': '#0b0b0b',
+        '--hg-ink': black ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)', '--hg-paper': black ? 'var(--uk-color-heading)' : 'var(--uk-color-bg)', '--hg-on-sale': 'var(--uk-color-bg)', '--hg-on-acid': '#0b0b0b', '--hg-on-photo': '#ffffff',
       }}
     >
       <div

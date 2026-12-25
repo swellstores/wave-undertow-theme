@@ -185,7 +185,7 @@ export default function ProductShowcase(p: Props) {
   const { t, site } = p;
   const anchor = useId().replace(/[^\w-]/g, '');
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the blocks alone
+  if (!item) return <section className="uk-if-blocks"><div className="uk-container uk-container--wide"><div className="uk-product-info">{p.blocks}</div></div></section>; // no product: the merchant’s text blocks alone
   const own = site?.page.kind === 'product' && item.url === site.page.path;
   const main = item.selected?.image ?? item.image;
   const photos = (Array.isArray(item.images) ? item.images : []).filter((x) => x && x.url);

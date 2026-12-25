@@ -9,3 +9,10 @@ Clearer menus and product options, and returns from the order page.
 - **Returns.** While your store takes returns, a customer's order links to your return page. You can change or remove the link's words in Store text.
 - **Cart and account.** When a change doesn't go through, shoppers are asked to try again.
 - **Drop countdown.** A sale product's old price is easy to read on the dark band.
+- **Product grid.** On phones it shows one clean column when you choose one column and have a feature tile.
+- **Statement.** Highlighted words no longer cover the line above.
+- **Shop the look.** It is easy to read on black, and the photo keeps its size on the right.
+- **Menu and search.** They open one at a time and close with Escape or a tap outside.
+- **Ticker, lookbook and drop.** Ticker messages that stand still wrap on phones, the lookbook has no gap beside its last tile, and the drop's email label is easy to read over a photo.
+- **Slideshows, videos and text.** A slideshow with the Banner height grows on a phone, so its words and buttons are never cut off. Line breaks you type in an intro, an FAQ answer, the footer or the newsletter show on your store. Upright videos sit side by side in one row.
+- **Orders and subscriptions.** An order shows what gift cards and account credit paid and what was refunded, and a free trial shows in the cart and on orders.

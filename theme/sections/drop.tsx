@@ -79,10 +79,10 @@ function fullDate(at: number, locale: string | undefined, zone: string): string 
 }
 
 // A heading's size, never wider than the page: the size asked for, or less when its longest word would not fit the
-// container (about .62em a capital in the display face, generously).
+// container (about .62em a capital in the display face, generously). Never under 30px: a longer word breaks instead.
 const fit = (text: string, size: string) => {
   const longest = Math.max(4, ...String(text).split(/\s+/).map((w) => w.length));
-  return `min(${size}, calc((100vw - 2 * var(--uk-gutter)) / ${(longest * 0.62).toFixed(2)}))`;
+  return `max(30px, min(${size}, calc(100cqi / ${(longest * 0.55).toFixed(2)})))`;
 };
 
 const attrOf = (p: ProductData, name: string) => (p.attributes ?? []).find((a) => a && a.name.trim().toLowerCase() === name.trim().toLowerCase());
@@ -103,6 +103,7 @@ export const styles = `
 & .dr-buy { position: relative; z-index: 2; }
 & .dr-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; max-width: 520px; }
 & .dr-form .uk-field { flex: 1 1 220px; }
+& .dr-photo .dr-form .uk-field { color: inherit; }
 & .dr-live { display: inline-flex; align-items: center; gap: 10px; }
 & .dr-live::before { content: ""; width: 10px; height: 10px; background: var(--uk-color-highlight); box-shadow: 0 0 0 2px currentColor; }
 @media (prefers-reduced-motion: no-preference) {
@@ -177,11 +178,11 @@ export default function Drop(p: Props) {
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(calc(90deg * var(--uk-dir, 1)), rgba(0,0,0,.82), rgba(0,0,0,.35))' }} />
           </div>
         ) : null}
-        <div className="uk-container uk-container--wide" style={{ padding: 'var(--uk-section-md) var(--uk-gutter)', color: photo ? '#ffffff' : undefined }}>
+        <div className={photo ? 'uk-container uk-container--wide dr-photo' : 'uk-container uk-container--wide'} style={{ padding: 'var(--uk-section-md) var(--uk-gutter)', color: photo ? '#ffffff' : undefined }}>
           <div className="dr-split" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.1fr) minmax(0, 1fr)', gap: 'clamp(28px, 5vw, 80px)', alignItems: 'end' }}>
-            <div style={{ display: 'grid', gap: 'clamp(12px, 1.6vw, 20px)', alignContent: 'end' }}>
+            <div style={{ containerType: 'inline-size', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', overflowWrap: 'anywhere', gap: 'clamp(12px, 1.6vw, 20px)', alignContent: 'end' }}>
               {eyebrow ? <p style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 13, fontWeight: 700, letterSpacing: '.18em', textTransform: 'uppercase' }}>{eyebrow}</p> : null}
-              {heading ? <h2 className="uk-heading" style={{ margin: 0, fontSize: fit(heading, 'clamp(48px, 10vw, 168px)'), lineHeight: 0.84, color: 'inherit' }}>{heading}</h2> : null}
+              {heading ? <h2 className="uk-heading" style={{ margin: 0, overflowWrap: 'anywhere', fontSize: fit(heading, 'clamp(48px, 10vw, 168px)'), lineHeight: 0.84, color: 'inherit' }}>{heading}</h2> : null}
               {words ? <p style={{ maxWidth: 480, margin: 0, fontSize: 'clamp(16px, 1.3vw, 18px)', lineHeight: 1.5, opacity: 0.88 }}>{words}</p> : null}
             </div>
             <div style={{ display: 'grid', gap: 'clamp(14px, 1.8vw, 22px)', alignContent: 'end' }}>

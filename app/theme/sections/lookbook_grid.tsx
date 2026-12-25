@@ -73,7 +73,7 @@ export const styles = `
 @media (max-width: 760px) {
   & .lb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 46vw; }
   & .lb-grid > li { grid-column: span 1 !important; grid-row: span 1 !important; }
-  & .lb-grid > li:nth-child(3n + 1) { grid-column: span 2 !important; grid-row: span 1 !important; }
+  & .lb-grid > li:nth-child(3n + 1), & .lb-grid > li:nth-child(3n + 2):last-child { grid-column: span 2 !important; grid-row: span 1 !important; }
   & .lb-even { grid-auto-rows: auto; }
 }
 `;

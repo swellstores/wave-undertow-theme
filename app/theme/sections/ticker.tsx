@@ -46,6 +46,7 @@ export const styles = `
 & .tk-pause:has(input:checked) .tk-play { display: block; }
 & .tk-pause:has(input:checked) .tk-bars { display: none; }
 & .tk-still .tk-track { width: auto; justify-content: center; }
+& .tk-still .tk-run { flex: 0 1 auto; flex-wrap: wrap; justify-content: center; row-gap: 6px; padding: 0 var(--uk-gutter); }
 @media (prefers-reduced-motion: no-preference) {
   & .tk-moving .tk-track { animation: tk-slide linear infinite; }
   & .tk-window:hover .tk-track, & .tk-window:focus-within .tk-track, & .tk-band:has(.tk-pause input:checked) .tk-track { animation-play-state: paused; }
@@ -72,7 +73,7 @@ export default function Ticker({ t, site, items = [], motion = 'scroll', tone = 
   const run = (copy: number) => (
     <ul key={copy} className="tk-run" aria-hidden={copy > 0 ? 'true' : undefined}>
       {words.map((w, i) => (
-        <li key={i} style={{ display: 'flex', alignItems: 'center', gap: 28, paddingInlineEnd: 28, whiteSpace: 'nowrap' }}>
+        <li key={i} style={{ display: 'flex', alignItems: 'center', gap: 28, paddingInlineEnd: 28, whiteSpace: moving ? 'nowrap' : undefined }}>
           {w.href ? <a href={w.href} tabIndex={copy > 0 ? -1 : undefined}>{w.text}</a> : <span>{w.text}</span>}
           <span aria-hidden="true" style={{ fontSize: 9 }}>✦</span>
         </li>

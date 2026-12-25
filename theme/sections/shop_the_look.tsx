@@ -34,6 +34,7 @@ const SHAPES: Record<string, string> = { portrait: '4 / 5', square: '1 / 1', lan
 
 export const styles = `
 & .sl-wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+& .sl-right { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
 & .sl-right .sl-photo { order: 2; }
 & .sl-photo .uk-shoppable-media { aspect-ratio: var(--sl-shape); border-radius: 0; }
 & .sl-photo .uk-shoppable { isolation: isolate; }
@@ -47,7 +48,7 @@ export const styles = `
 & .sl-side .uk-sell-name { font-family: var(--uk-font-heading); font-size: 15px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
 & .sl-side .uk-sell-text .uk-price { font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 13px; font-weight: 400; }
 @media (max-width: 860px) {
-  & .sl-wrap { grid-template-columns: minmax(0, 1fr); }
+  & .sl-wrap, & .sl-right { grid-template-columns: minmax(0, 1fr); }
   & .sl-right .sl-photo { order: 0; }
 }
 `;
@@ -61,13 +62,23 @@ export default function ShopTheLook({ t, image, eyebrow, heading, text, products
   const to = { link: link_label ? safeUrl(link_href) : undefined };
   const shapeKey = shape || 'portrait';
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: black ? 'var(--uk-color-heading)' : muted ? 'var(--uk-color-muted-bg)' : undefined, color: black ? 'var(--uk-color-bg)' : undefined, ...sectionColours(colours) }}>
+    <section style={{ padding: 'var(--uk-section-md) 0', background: black ? 'var(--uk-color-heading)' : muted ? 'var(--uk-color-muted-bg)' : undefined, color: black ? 'var(--uk-color-bg)' : undefined, '--sl-ink': black ? 'var(--uk-color-bg)' : undefined, '--sl-paper': black ? 'var(--uk-color-heading)' : undefined, ...sectionColours(colours) }}>
       <div className="uk-container uk-container--wide">
         <div className={photo_side === 'right' ? 'sl-wrap sl-right' : 'sl-wrap'} style={{ '--sl-shape': SHAPES[shapeKey] ?? SHAPES.portrait }}>
           <div className="sl-photo">
             <ShoppableImage image={photo} sizes="(max-width: 860px) 100vw, 56vw">{blocks}</ShoppableImage>
           </div>
-          <div className="sl-side" style={{ display: 'grid', gap: 'clamp(14px, 1.8vw, 22px)', alignContent: 'center' }}>
+          <div
+            className="sl-side"
+            style={{
+              display: 'grid', gap: 'clamp(14px, 1.8vw, 22px)', alignContent: 'center',
+              // on black the tokens turn round here, so the list's names, prices, rules and buttons read (the pins keep theirs)
+              '--uk-color-heading': black ? 'var(--sl-ink)' : undefined, '--uk-color-ink': black ? 'var(--sl-ink)' : undefined, '--uk-color-bg': black ? 'var(--sl-paper)' : undefined,
+              '--uk-color-text-muted': black ? 'color-mix(in srgb, var(--sl-ink) 72%, transparent)' : undefined, '--uk-color-outline': black ? 'var(--sl-ink)' : undefined,
+              '--uk-color-line': black ? 'color-mix(in srgb, var(--sl-ink) 22%, transparent)' : undefined, '--uk-color-sale': black ? 'var(--uk-color-highlight)' : undefined,
+              '--uk-color-accent': black ? 'var(--uk-color-highlight)' : undefined, '--uk-color-on-accent': black ? '#0b0b0b' : undefined, '--uk-color-accent-text': black ? 'var(--uk-color-highlight)' : undefined,
+            }}
+          >
             {eyebrow ? <p className="uk-eyebrow" style={{ margin: 0, color: black ? 'var(--uk-color-highlight)' : undefined }}>{eyebrow}</p> : null}
             {heading ? <h2 className="uk-heading" style={{ margin: 0, fontSize: 'clamp(40px, 5.6vw, 92px)', lineHeight: 0.88, color: 'inherit' }}>{heading}</h2> : null}
             {text ? <p style={{ margin: 0, maxWidth: 480, fontSize: 'var(--uk-text-md)', lineHeight: 1.55, opacity: 0.86 }}>{text}</p> : null}

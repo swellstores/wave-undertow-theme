@@ -5,7 +5,8 @@ import { CartLink, Icon, Image, Notice, safeUrl, SearchBox, sectionColours } fro
 // The header: the logo (the theme settings' image, else the store's name in the display face), the store's menu (Swell's
 // menu editor) in small capitals, and search, account and cart. A top item with children opens a full-width panel
 // (its children as columns, their own children as links, "Shop all" and, when this section has one for that item, a
-// photo tile); panels are <details> sharing one name, so one opens at a time, by keyboard too, without scripts. Search
+// photo tile); panels, the phone menu and search are <details> sharing one name, so one opens at a time, by keyboard too,
+// without scripts (uk-nav-dropdown: the site's script closes them on Escape and on a tap outside). Search
 // opens a panel with the store's search box (suggestions as the shopper types). On phones, or when the menu is too wide
 // for the row, the menu sits behind a menu button as large stacked links.
 // over_hero: on the home page only, the header lies over the first section (a video or photo hero) with no background
@@ -70,6 +71,7 @@ export const styles = `
 & .sh .uk-cart-link { min-height: 44px; padding: 0 12px; border-color: currentColor; color: inherit; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 & .sh .uk-cart-link [data-site-slot]:not([hidden]) { background: var(--uk-color-highlight); color: var(--sh-on-acid); }
 & .sh-burger, & .sh-search { position: static; }
+& .sh-burger > summary .uk-icon, & .sh-search > summary .uk-icon { transform: none !important; }
 & .sh-burger > .sh-icon { display: none; }
 & .sh-burger-panel { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; max-height: calc(100svh - 110px); overflow-y: auto; padding: 8px var(--uk-gutter) 28px; background: var(--uk-color-bg); color: var(--uk-color-heading); border-bottom: 2px solid var(--uk-color-heading); }
 & .sh-burger-panel ul { margin: 0; padding: 0; list-style: none; }
@@ -151,7 +153,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
             <a className="sh-logo" href={to.home}>{logoMark}</a>
             <div className="sh-lead" style={{ alignItems: 'center' }}>
               {items.length ? (
-                <details className="sh-burger">
+                <details className="uk-nav-dropdown sh-burger" name={group}>
                   <summary className="sh-icon"><Icon name="menu" size={22} /><span className="uk-visually-hidden">{t('navigation.menu') || menu?.name || 'Menu'}</span></summary>
                   <nav className="sh-burger-panel" aria-label={t('navigation.menu') || menu?.name || undefined}>
                     <ul>
@@ -200,7 +202,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
                     }
                     return (
                       <li key={i} className={item.active ? 'sh-active' : undefined}>
-                        <details className="sh-drop" name={group}>
+                        <details className="uk-nav-dropdown sh-drop" name={group}>
                           <summary className="sh-link">{item.name}<Icon name="chevron" size={14} /></summary>
                           <div className="sh-panel">
                             <div className="uk-container uk-container--wide" style={{ display: 'flex', flexWrap: 'wrap', gap: 'clamp(24px, 4vw, 64px)', padding: '28px var(--uk-gutter) 36px' }}>
@@ -246,7 +248,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
               ) : null}
             </nav>
             <div className="sh-tools">
-              <details className="sh-search">
+              <details className="uk-nav-dropdown sh-search" name={group}>
                 <summary className="sh-icon"><Icon name="search" size={21} /><span className="uk-visually-hidden">{searchLabel}</span></summary>
                 <div className="sh-search-panel">
                   <div className="uk-container uk-container--wide" style={{ maxWidth: 980 }}>

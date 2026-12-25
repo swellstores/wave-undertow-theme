@@ -45,10 +45,10 @@ const mediaUrl = (v: unknown): string | undefined => {
 };
 
 // A heading's size, never wider than the page: the size asked for, or less when its longest word would not fit the
-// container (about .62em a capital in the display face, generously).
+// container (about .62em a capital in the display face, generously). Never under 30px: a longer word breaks instead.
 const fit = (text: string, size: string) => {
   const longest = Math.max(4, ...String(text).split(/\s+/).map((w) => w.length));
-  return `min(${size}, calc((100vw - 2 * var(--uk-gutter)) / ${(longest * 0.62).toFixed(2)}))`;
+  return `max(30px, min(${size}, calc((100vw - 2 * var(--uk-gutter)) / ${(longest * 0.62).toFixed(2)})))`;
 };
 
 const HEIGHTS: Record<string, string> = { screen: 'max(560px, calc(100svh - 120px))', tall: 'clamp(520px, 78svh, 900px)', medium: 'clamp(420px, 56svh, 640px)' };
@@ -137,8 +137,8 @@ export default function VideoHero(p: Props) {
               {eyebrow}
             </p>
           ) : null}
-          {heading && h1 ? <h1 className="uk-heading" style={{ margin: 0, fontSize: big, lineHeight: 0.86, letterSpacing: '-.005em', color: fg, textWrap: 'balance' }}>{heading}</h1> : null}
-          {heading && !h1 ? <h2 className="uk-heading" style={{ margin: 0, fontSize: big, lineHeight: 0.86, letterSpacing: '-.005em', color: fg, textWrap: 'balance' }}>{heading}</h2> : null}
+          {heading && h1 ? <h1 className="uk-heading" style={{ margin: 0, overflowWrap: 'anywhere', fontSize: big, lineHeight: 0.86, letterSpacing: '-.005em', color: fg, textWrap: 'balance' }}>{heading}</h1> : null}
+          {heading && !h1 ? <h2 className="uk-heading" style={{ margin: 0, overflowWrap: 'anywhere', fontSize: big, lineHeight: 0.86, letterSpacing: '-.005em', color: fg, textWrap: 'balance' }}>{heading}</h2> : null}
           {text ? <p style={{ maxWidth: 520, margin: 0, fontSize: 'clamp(16px, 1.4vw, 19px)', lineHeight: 1.5, opacity: 0.92 }}>{text}</p> : null}
           {(cta_label && cta.href) || (secondary_label && cta.second) ? (
             <div className="vh-actions" style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 6, justifyContent: centred ? 'center' : undefined }}>
