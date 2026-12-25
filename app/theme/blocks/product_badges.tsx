@@ -67,7 +67,7 @@ export default function ProductBadges({ t, site, section }: Props) {
   return (
     <p style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: 0 }}>
       {soon && t('drop.coming_soon') ? <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', letterSpacing: '.14em', textTransform: 'uppercase', fontWeight: 700, fontSize: 11, padding: '5px 8px 4px', background: 'var(--uk-color-heading)', color: 'var(--uk-color-highlight)' }}>{t('drop.coming_soon')}</span> : null}
-      {saleText ? <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', letterSpacing: '.14em', textTransform: 'uppercase', fontWeight: 700, fontSize: 11, padding: '5px 8px 4px', background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)' }}>{saleText}</span> : null}
+      {saleText ? <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', letterSpacing: '.14em', textTransform: 'uppercase', fontWeight: 700, fontSize: 11, padding: '5px 8px 4px', background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)' }}><bdi>{saleText}</bdi></span> : null}
       {sold && t('product.sold_out') ? <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', letterSpacing: '.14em', textTransform: 'uppercase', fontWeight: 700, fontSize: 11, padding: '5px 8px 4px', background: 'var(--uk-color-heading)', color: 'var(--uk-color-bg)' }}>{t('product.sold_out')}</span> : null}
     </p>
   );

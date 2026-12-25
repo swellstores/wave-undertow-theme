@@ -9,6 +9,8 @@ import { safeUrl, sectionColours } from 'ui-kit';
 //   How it moves: the words are repeated until each half of the track is wider than a wide screen (estimated from the
 //   characters at the band's largest size), then the track slides by half its width and starts again, so the loop has no
 //   seam. The first run of words is what screen readers and keyboards get; the repeats are hidden from them.
+//   Right to left, it starts at the right and direction and tilt are the reading direction's. Outlined words there have the
+//   band's color inside instead of nothing: Arabic letters overlap where they join, and their inner lines would show.
 export const schema = {
   label: 'Marquee',
   fields: [
@@ -66,7 +68,9 @@ export const styles = `
 & .mq-run { display: flex; flex: none; align-items: center; margin: 0; padding: 0; list-style: none; }
 & .mq-run a { color: inherit; text-decoration: none; }
 & .mq-run a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
-& .mq-pause { position: absolute; top: 50%; right: 8px; z-index: 1; display: grid; place-items: center; width: 30px; height: 30px; margin-top: -15px; background: var(--mq-bg); color: var(--mq-fg); box-shadow: 0 0 0 2px var(--mq-fg); cursor: pointer; }
+& .mq-hollow { -webkit-text-stroke: var(--mq-line) currentColor; -webkit-text-fill-color: transparent; }
+[dir="rtl"] & .mq-hollow { -webkit-text-stroke-width: calc(2 * var(--mq-line)); -webkit-text-fill-color: var(--mq-bg); paint-order: stroke; }
+& .mq-pause { position: absolute; top: 50%; inset-inline-end: 8px; z-index: 1; display: grid; place-items: center; width: 30px; height: 30px; margin-top: -15px; background: var(--mq-bg); color: var(--mq-fg); box-shadow: 0 0 0 2px var(--mq-fg); cursor: pointer; }
 & .mq-pause input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
 & .mq-pause:has(input:focus-visible) { outline: 2px solid var(--mq-fg); outline-offset: 3px; }
 & .mq-pause .mq-play { display: none; }
@@ -79,7 +83,7 @@ export const styles = `
 @media (prefers-reduced-motion: reduce) {
   & .mq-pause { display: none; }
 }
-@keyframes mq-slide { to { transform: translateX(-50%); } }
+@keyframes mq-slide { to { transform: translateX(calc(-50% * var(--uk-dir, 1))); } }
 `;
 
 export default function Marquee({ t, site, source = 'text', items = [], collections, size = 'large', type = 'display', outline = 'alternate', separator = 'star', tone = 'black', speed = 'medium', direction = 'left', tilt = 'none', logos = 'one colour', pause_control = 'show', ...colours }: Props) {
@@ -117,16 +121,15 @@ export default function Marquee({ t, site, source = 'text', items = [], collecti
     <ul key={copy} className="mq-run" aria-hidden={copy > 0 ? 'true' : undefined}>
       {words.map((w, i) => {
         const h = hollow(i);
-        const stroke = h ? `max(1px, ${s.max > 60 ? '0.022em' : '0.03em'}) currentColor` : undefined;
         // a logo: as tall as the words, its own name its alt text; one color turns it the band's text color (black or white)
         const mark1 = w.logo ? (
           <img src={w.logo.url} alt={copy > 0 ? '' : w.text || w.logo.alt || ''} loading="lazy" style={{ display: 'block', width: 'auto', height: '0.86em', maxWidth: 'none', objectFit: 'contain', filter: logos === 'as uploaded' ? undefined : tone === 'black' ? 'brightness(0) invert(1)' : 'brightness(0)' }} />
         ) : null;
         const word = w.href
-          ? <a href={w.href} tabIndex={copy > 0 ? -1 : undefined} style={{ WebkitTextStroke: w.logo ? undefined : stroke, WebkitTextFillColor: h && !w.logo ? 'transparent' : undefined }}>{mark1 ?? w.text}</a>
-          : <span style={{ WebkitTextStroke: w.logo ? undefined : stroke, WebkitTextFillColor: h && !w.logo ? 'transparent' : undefined }}>{mark1 ?? w.text}</span>;
+          ? <a href={w.href} tabIndex={copy > 0 ? -1 : undefined} className={h && !w.logo ? 'mq-hollow' : undefined}>{mark1 ?? w.text}</a>
+          : <span className={h && !w.logo ? 'mq-hollow' : undefined}>{mark1 ?? w.text}</span>;
         return (
-          <li key={i} style={{ display: 'flex', alignItems: 'center', gap: mark ? s.gap : 0, paddingRight: s.gap, whiteSpace: 'nowrap' }}>
+          <li key={i} style={{ display: 'flex', alignItems: 'center', gap: mark ? s.gap : 0, paddingInlineEnd: s.gap, whiteSpace: 'nowrap' }}>
             {word}
             {mark ? <span aria-hidden="true" style={{ fontSize: mark === '●' ? '.42em' : '.7em', lineHeight: 1, color: tone === 'black' && !own ? 'var(--uk-color-highlight)' : 'inherit' }}>{mark}</span> : null}
           </li>
@@ -142,9 +145,9 @@ export default function Marquee({ t, site, source = 'text', items = [], collecti
       <div
         className="mq-band"
         style={{
-          position: 'relative', '--mq-bg': bg, '--mq-fg': fg, background: bg, color: fg,
+          position: 'relative', '--mq-bg': bg, '--mq-fg': fg, '--mq-line': `max(1px, ${s.max > 60 ? '0.022em' : '0.03em'})`, background: bg, color: fg,
           borderTop: `2px solid ${p.edge}`, borderBottom: `2px solid ${p.edge}`,
-          transform: angle ? `rotate(${angle}deg)` : undefined, width: angle ? '104%' : undefined, marginLeft: angle ? '-2%' : undefined,
+          transform: angle ? `rotate(calc(${angle}deg * var(--uk-dir, 1)))` : undefined, width: angle ? '104%' : undefined, marginInlineStart: angle ? '-2%' : undefined,
           fontFamily: mono ? 'var(--uk-font-accent, var(--uk-font-body))' : 'var(--uk-font-heading)',
           fontSize: s.font, fontWeight: mono ? 400 : 700, lineHeight: 1.05, letterSpacing: mono ? '.08em' : '.02em', textTransform: 'uppercase',
         }}
@@ -155,7 +158,7 @@ export default function Marquee({ t, site, source = 'text', items = [], collecti
           </div>
         </div>
         {pause_control !== 'hide' && t('marquee.pause') ? (
-          <label className="mq-pause" style={{ width: size === 'ticker' ? 24 : undefined, height: size === 'ticker' ? 24 : undefined, marginTop: size === 'ticker' ? -12 : undefined, right: size === 'ticker' ? 6 : undefined }}>
+          <label className="mq-pause" style={{ width: size === 'ticker' ? 24 : undefined, height: size === 'ticker' ? 24 : undefined, marginTop: size === 'ticker' ? -12 : undefined, insetInlineEnd: size === 'ticker' ? 6 : undefined }}>
             <input type="checkbox" />
             <span className="uk-visually-hidden">{t('marquee.pause')}</span>
             <svg className="mq-bars" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor" /></svg>

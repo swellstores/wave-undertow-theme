@@ -134,7 +134,7 @@ export const styles = `
 & .ps-buy .uk-product-info > [data-block-type="product_price"] ~ :is([data-block-type="variant_picker"], [data-block-type="purchase_options"], [data-block-type="product_quantity"], [data-block-type="add_to_cart"]) { margin-top: -2px; }
 & .ps-noqty [data-block-type="product_quantity"], & .ps-locked :is([data-block-type="product_price"], [data-block-type="variant_picker"], [data-block-type="purchase_options"], [data-block-type="product_quantity"], [data-block-type="add_to_cart"]) { display: none !important; }
 & .ps-buy .uk-product-price { font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 20px; font-weight: 700; letter-spacing: .02em; }
-& .ps-buy .uk-option > legend { font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+& .ps-buy .uk-option > legend, & .ps-buy .uk-field > .uk-label { font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 & .ps-buy .uk-choice > span { min-width: 52px; min-height: 46px; justify-content: center; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 & .ps-buy .uk-choice > input:checked + span { background: var(--uk-color-heading); border-color: var(--uk-color-heading); color: var(--uk-color-bg); }
 & .ps-buy .uk-choice--unavailable > span { border-style: solid; background: linear-gradient(to top right, transparent calc(50% - 1px), var(--uk-color-outline) calc(50% - 1px), var(--uk-color-outline) calc(50% + 1px), transparent calc(50% + 1px)); text-decoration: none; color: var(--uk-color-text-subtle); }
@@ -156,7 +156,7 @@ export const styles = `
 & .ps-buy .uk-promises { gap: 10px; padding: 0; background: none; color: inherit; }
 & .ps-buy .uk-promise-icon { place-items: center; width: 28px; height: 28px; background: var(--uk-color-highlight); color: var(--uk-color-ink); }
 & .ps-buy .uk-promise-icon svg { width: 16px; height: 16px; }
-& .ps-guide table { width: 100%; border-collapse: collapse; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 13px; text-align: left; }
+& .ps-guide table { width: 100%; border-collapse: collapse; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 13px; text-align: start; }
 & .ps-guide th, & .ps-guide td { padding: 9px 8px; border-bottom: 1px solid var(--uk-color-line); white-space: nowrap; }
 & .ps-guide thead th { border-bottom: 2px solid var(--uk-color-heading); color: var(--uk-color-heading); letter-spacing: .1em; text-transform: uppercase; font-size: 11px; }
 & .ps-guide tbody th { color: var(--uk-color-heading); }
@@ -178,6 +178,7 @@ export const styles = `
   & .ps-photos { display: grid; grid-auto-flow: column; grid-auto-columns: 86%; grid-template-columns: none; gap: 8px; margin: 0 calc(var(--uk-gutter) * -1); padding: 0 var(--uk-gutter); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--uk-gutter); scrollbar-width: none; }
   & .ps-photos > li { scroll-snap-align: start; }
 }
+& .ps-photos:has(> li:only-child) { grid-template-columns: minmax(0, 1fr); }
 `;
 
 export default function ProductShowcase(p: Props) {
@@ -216,7 +217,7 @@ export default function ProductShowcase(p: Props) {
                 {shown.map((ph, i) => (
                   <li key={ph.url}>
                     <a className="ps-photo" href={ph.url} style={{ aspectRatio: '4 / 5' }} aria-label={t('product.photo', { number: i + 1 }) || undefined}>
-                      <Image image={ph} alt={ph.alt && ph.alt !== item.name ? ph.alt : ''} sizes={p.gallery === 'stack' || p.gallery === 'single' ? '(max-width: 990px) 86vw, 58vw' : '(max-width: 990px) 86vw, 29vw'} priority={i === 0} variantImage={i === 0} />
+                      <Image image={ph} alt={ph.alt && ph.alt !== item.name ? ph.alt : ''} sizes={p.gallery === 'stack' || shown.length === 1 ? '(max-width: 990px) 86vw, 58vw' : '(max-width: 990px) 86vw, 29vw'} priority={i === 0} variantImage={i === 0} />
                     </a>
                   </li>
                 ))}

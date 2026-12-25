@@ -61,7 +61,7 @@ const SHADES: Record<string, string> = {
 
 export const styles = `
 & .vh-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-& .vh-pause { position: absolute; right: clamp(12px, 2.4vw, 32px); bottom: clamp(12px, 2.4vw, 32px); z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; color: var(--vh-fg); box-shadow: inset 0 0 0 2px currentColor; cursor: pointer; }
+& .vh-pause { position: absolute; inset-inline-end: clamp(12px, 2.4vw, 32px); bottom: clamp(12px, 2.4vw, 32px); z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; color: var(--vh-fg); box-shadow: inset 0 0 0 2px currentColor; cursor: pointer; }
 & .vh-pause input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
 & .vh-pause:has(input:focus-visible) { outline: 2px solid currentColor; outline-offset: 3px; }
 & .vh-pause:hover { background: color-mix(in srgb, currentColor 16%, transparent); }
@@ -125,11 +125,11 @@ export default function VideoHero(p: Props) {
           <div style={{ position: 'absolute', inset: 0, background: SHADES[shade] ?? SHADES.medium }} />
         </div>
       ) : (
-        <p aria-hidden="true" className="uk-title" style={{ position: 'absolute', right: '-0.04em', bottom: '-0.18em', zIndex: -1, margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(160px, 34vw, 560px)', lineHeight: 0.8, textTransform: 'uppercase', WebkitTextFillColor: 'transparent', WebkitTextStroke: '2px color-mix(in srgb, currentColor 24%, transparent)', whiteSpace: 'nowrap', pointerEvents: 'none' }}>
+        <p aria-hidden="true" className="uk-title" style={{ position: 'absolute', insetInlineEnd: '-0.04em', bottom: '-0.18em', zIndex: -1, margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(160px, 34vw, 560px)', lineHeight: 0.8, textTransform: 'uppercase', WebkitTextFillColor: 'transparent', WebkitTextStroke: '2px color-mix(in srgb, currentColor 24%, transparent)', whiteSpace: 'nowrap', pointerEvents: 'none' }}>
           {heading.slice(0, 1)}
         </p>
       )}
-      <div className="uk-container uk-container--wide" style={{ alignSelf: position === 'center' ? 'center' : 'end', width: '100%', padding: `clamp(96px, 14vh, 160px) var(--uk-gutter) clamp(36px, 6vh, 72px)`, textAlign: centred ? 'center' : 'left' }}>
+      <div className="uk-container uk-container--wide" style={{ alignSelf: position === 'center' ? 'center' : 'end', width: '100%', padding: `clamp(96px, 14vh, 160px) var(--uk-gutter) clamp(36px, 6vh, 72px)`, textAlign: centred ? 'center' : 'start' }}>
         <div className="vh-words" style={{ display: 'grid', gap: 'clamp(14px, 2vw, 24px)', justifyItems: centred ? 'center' : 'start', maxWidth: centred ? undefined : 'min(1100px, 100%)', marginInline: centred ? 'auto' : undefined }}>
           {eyebrow ? (
             <p style={{ display: 'inline-flex', alignItems: 'center', gap: 10, margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 13, fontWeight: 700, letterSpacing: '.18em', textTransform: 'uppercase' }}>

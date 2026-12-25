@@ -55,7 +55,7 @@ export const styles = `
 & .sh-center .sh-tools { order: 3; }
 & .sh-logo { display: block; max-width: min(340px, 30vw); color: inherit; text-decoration: none; font-family: var(--uk-font-heading); font-size: clamp(18px, 2.4vw, 30px); font-weight: 700; line-height: 1; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 & .sh-nav > ul { display: flex; flex-wrap: wrap; align-items: center; gap: 4px clamp(14px, 1.8vw, 28px); margin: 0; padding: 0; list-style: none; }
-& .sh-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; text-decoration: none; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; list-style: none; background-image: linear-gradient(currentColor, currentColor); background-size: 0 2px; background-position: 0 calc(100% - 10px); background-repeat: no-repeat; }
+& .sh-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; text-decoration: none; font-family: var(--uk-font-accent, var(--uk-font-body)); font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; list-style: none; background-image: linear-gradient(currentColor, currentColor); background-size: 0 2px; background-position: calc(50% - 50% * var(--uk-dir, 1)) calc(100% - 10px); background-repeat: no-repeat; }
 & .sh-link::-webkit-details-marker { display: none; }
 & .sh-link:hover, & .sh-link[aria-current="page"], & .sh-active > .sh-link, & details[open] > .sh-link { background-size: 100% 2px; }
 & .sh-drop { position: static; }
@@ -126,10 +126,13 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
   const navWidth = items.reduce((w, i) => w + i.name.length * 10.4 + 28 + (kids(i).length ? 22 : 0), 0);
   const fold = navWidth > 760;
   const to = { home: '/' };
+  // "Shop all Jackets"; "Shop all" for an item whose name the words already say (Shop)
+  const every = t('nav.shop_all', { name: '' }).trim();
+  const shopAll = (item: { name: string }) => (` ${every} `.toLowerCase().includes(` ${item.name.toLowerCase()} `) ? every : t('nav.shop_all', { name: item.name }));
   const logoMark = logo ? (
     <img
       src={logo.url} alt={logo.alt || name || t('navigation.home') || 'Home'} width={logo.width} height={logo.height}
-      style={{ display: 'block', width: width ? `min(${width}px, 100%)` : 'auto', height: width ? 'auto' : 36, maxHeight: 'min(56px, 12vw)', objectFit: 'contain', objectPosition: layout === 'center' ? 'center' : 'left center' }}
+      style={{ display: 'block', width: width ? `min(${width}px, 100%)` : 'auto', height: width ? 'auto' : 36, maxHeight: 'min(56px, 12vw)', objectFit: 'contain', objectPosition: layout === 'center' ? 'center' : 'calc(50% - 50% * var(--uk-dir, 1)) center' }}
     />
   ) : name;
   return (
@@ -161,7 +164,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
                               <details>
                                 <summary className="sh-big">{item.name}<Icon name="chevron" size={22} /></summary>
                                 <ul className="sh-sub" style={{ padding: '6px 0 12px' }}>
-                                  {href.to && t('nav.shop_all') ? <li><a href={href.to}>{t('nav.shop_all', { name: item.name })}</a></li> : null}
+                                  {href.to && t('nav.shop_all') ? <li><a href={href.to}>{shopAll(item)}</a></li> : null}
                                   {children.map((c, j) => {
                                     const link = { to: safeUrl(c.url ?? undefined) };
                                     return <li key={j}>{link.to ? <a href={link.to} aria-current={c.current ? 'page' : undefined}>{c.name}</a> : <span>{c.name}</span>}</li>;
@@ -175,6 +178,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
                         );
                       })}
                     </ul>
+                    {account && t('account.title') ? <p className="sh-sub" style={{ margin: '16px 0 0' }}><a href="/account">{t('account.title')}</a></p> : null}
                   </nav>
                 </details>
               ) : null}
@@ -222,7 +226,7 @@ export default function SiteHeader({ t, site, menu, layout = 'left', over_hero =
                                 })}
                                 {href.to && t('nav.shop_all') ? (
                                   <p style={{ gridColumn: '1 / -1', margin: 0 }}>
-                                    <a className="uk-button uk-button--primary" href={href.to}>{t('nav.shop_all', { name: item.name })}</a>
+                                    <a className="uk-button uk-button--primary" href={href.to}>{shopAll(item)}</a>
                                   </p>
                                 ) : null}
                               </div>

@@ -174,7 +174,7 @@ export default function Drop(p: Props) {
         {photo ? (
           <div aria-hidden="true" style={{ position: 'absolute', inset: 0, zIndex: -1 }}>
             <div className="uk-media" style={{ position: 'absolute', inset: 0, borderRadius: 0 }}><Image image={photo} alt="" sizes="100vw" /></div>
-            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.35))' }} />
+            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(calc(90deg * var(--uk-dir, 1)), rgba(0,0,0,.82), rgba(0,0,0,.35))' }} />
           </div>
         ) : null}
         <div className="uk-container uk-container--wide" style={{ padding: 'var(--uk-section-md) var(--uk-gutter)', color: photo ? '#ffffff' : undefined }}>
@@ -228,6 +228,7 @@ export default function Drop(p: Props) {
             '--uk-color-bg': turned ? 'var(--dr-paper)' : undefined, '--uk-color-tile': turned ? 'color-mix(in srgb, var(--dr-ink) 10%, var(--dr-paper))' : undefined,
             '--uk-color-accent': black ? 'var(--uk-color-highlight)' : acid ? '#0b0b0b' : undefined, '--uk-color-on-accent': black ? '#0b0b0b' : acid ? 'var(--uk-color-highlight)' : undefined,
             '--uk-color-outline': turned ? 'var(--dr-ink)' : undefined, '--uk-color-sale': turned ? 'var(--dr-ink)' : undefined,
+            '--uk-color-text-muted': turned ? 'color-mix(in srgb, var(--dr-ink) 76%, transparent)' : undefined,
           }}
         >
           <ul className="dr-grid" style={{ '--dr-cols': String(cols) }}>
@@ -239,9 +240,9 @@ export default function Drop(p: Props) {
                     <span className="uk-media" style={{ aspectRatio: '4 / 5', borderRadius: 0, background: 'var(--uk-color-tile)' }}>
                       {x.image ? <span className="uk-media" style={{ position: 'absolute', inset: 0, borderRadius: 0, filter: blur ? 'blur(14px) grayscale(1)' : sold ? 'grayscale(1)' : undefined, opacity: sold ? 0.55 : 1, transform: blur ? 'scale(1.12)' : undefined }}><Image image={x.image} alt="" sizes="(max-width: 600px) 50vw, 25vw" /></span> : <Icon name="bag" size={40} />}
                       {state === 'soon' && t('drop.coming_soon') ? (
-                        <span style={{ position: 'absolute', top: 10, left: 10, padding: '5px 8px 4px', background: 'var(--uk-color-highlight)', color: '#0b0b0b', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>{t('drop.coming_soon')}</span>
+                        <span style={{ position: 'absolute', top: 10, insetInlineStart: 10, padding: '5px 8px 4px', background: 'var(--uk-color-highlight)', color: '#0b0b0b', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>{t('drop.coming_soon')}</span>
                       ) : sold && t('product.sold_out') ? (
-                        <span style={{ position: 'absolute', top: 10, left: 10, padding: '5px 8px 4px', background: 'var(--dr-ink)', color: 'var(--dr-paper)', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>{t('product.sold_out')}</span>
+                        <span style={{ position: 'absolute', top: 10, insetInlineStart: 10, padding: '5px 8px 4px', background: 'var(--dr-ink)', color: 'var(--dr-paper)', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase' }}>{t('product.sold_out')}</span>
                       ) : null}
                     </span>
                     <a className="dr-name" href={x.url} style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(15px, 1.25vw, 18px)', fontWeight: 600, lineHeight: 1.15, letterSpacing: '.02em', textTransform: 'uppercase' }}>{x.name}</a>

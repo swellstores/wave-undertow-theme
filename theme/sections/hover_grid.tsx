@@ -185,7 +185,7 @@ const BADGE_FG: Record<string, string> = { sold: 'var(--hg-paper)', sale: 'var(-
 function Badge({ children, tone }: { children: string; tone: 'sold' | 'sale' | 'tag' | 'soon' }) {
   return (
     <span style={{ display: 'inline-block', padding: '5px 8px 4px', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 11, fontWeight: 700, lineHeight: 1.1, letterSpacing: '.1em', textTransform: 'uppercase', background: BADGE_BG[tone], color: BADGE_FG[tone] }}>
-      {children}
+      <bdi>{children}</bdi>
     </span>
   );
 }
@@ -226,10 +226,10 @@ function Card({ p, look, priority }: { p: ProductData; look: Look; priority: boo
         {second ? <span className="hg-alt"><Image image={second} alt="" sizes={look.img} /></span> : null}
         {sold && t('product.sold_out') ? (
           <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', background: 'color-mix(in srgb, var(--uk-color-bg) 45%, transparent)' }}>
-            <span style={{ padding: '6px 14px 4px', border: '3px solid var(--uk-color-heading)', background: 'var(--uk-color-bg)', color: 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', transform: 'rotate(-8deg)' }}>{t('product.sold_out')}</span>
+            <span style={{ padding: '6px 14px 4px', border: '3px solid var(--uk-color-heading)', background: 'var(--uk-color-bg)', color: 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(18px, 2vw, 26px)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', transform: 'rotate(calc(-8deg * var(--uk-dir, 1)))' }}>{t('product.sold_out')}</span>
           </span>
         ) : null}
-        <span style={{ position: 'absolute', top: 10, left: 10, display: 'flex', flexWrap: 'wrap', gap: 6, maxWidth: 'calc(100% - 20px)' }}>
+        <span style={{ position: 'absolute', top: 10, insetInlineStart: 10, display: 'flex', flexWrap: 'wrap', gap: 6, maxWidth: 'calc(100% - 20px)' }}>
           {soon && t('drop.coming_soon') ? <Badge tone="soon">{t('drop.coming_soon')}</Badge> : null}
           {saleText ? <Badge tone="sale">{saleText}</Badge> : null}
           {tag && !sold ? <Badge tone="tag">{tag}</Badge> : null}
@@ -256,7 +256,7 @@ function Card({ p, look, priority }: { p: ProductData; look: Look; priority: boo
         {swatched.length ? (
           <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6, margin: '2px 0 0', fontSize: 11, color: 'var(--uk-color-text-muted)' }}>
             {swatched.slice(0, 6).map((c) => <SwatchDot key={c.id || c.name} swatch={c.swatch} />)}
-            {swatched.length > 6 ? <span aria-hidden="true">{`+${swatched.length - 6}`}</span> : null}
+            {swatched.length > 6 ? <bdi aria-hidden="true">{`+${swatched.length - 6}`}</bdi> : null}
             <span className="uk-visually-hidden">{`${swatchOpt!.name}: ${swatched.map((c) => c.name).join(', ')}`}</span>
           </p>
         ) : null}

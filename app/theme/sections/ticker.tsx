@@ -39,7 +39,7 @@ export const styles = `
 & .tk-track { display: flex; width: max-content; }
 & .tk-run { display: flex; flex: none; align-items: center; margin: 0; padding: 0; list-style: none; }
 & .tk-run a { color: inherit; text-underline-offset: 3px; }
-& .tk-pause { position: absolute; top: 50%; right: 6px; display: grid; place-items: center; width: 24px; height: 24px; margin-top: -12px; background: var(--tk-bg); color: inherit; box-shadow: 0 0 0 2px currentColor; cursor: pointer; }
+& .tk-pause { position: absolute; top: 50%; inset-inline-end: 6px; display: grid; place-items: center; width: 24px; height: 24px; margin-top: -12px; background: var(--tk-bg); color: inherit; box-shadow: 0 0 0 2px currentColor; cursor: pointer; }
 & .tk-pause input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
 & .tk-pause:has(input:focus-visible) { outline: 2px solid currentColor; outline-offset: 2px; }
 & .tk-pause .tk-play { display: none; }
@@ -53,7 +53,7 @@ export const styles = `
 @media (prefers-reduced-motion: reduce) {
   & .tk-pause { display: none; }
 }
-@keyframes tk-slide { to { transform: translateX(-50%); } }
+@keyframes tk-slide { to { transform: translateX(calc(-50% * var(--uk-dir, 1))); } }
 `;
 
 export default function Ticker({ t, site, items = [], motion = 'scroll', tone = 'acid', pause_control = 'show', ...colours }: Props) {
@@ -72,7 +72,7 @@ export default function Ticker({ t, site, items = [], motion = 'scroll', tone = 
   const run = (copy: number) => (
     <ul key={copy} className="tk-run" aria-hidden={copy > 0 ? 'true' : undefined}>
       {words.map((w, i) => (
-        <li key={i} style={{ display: 'flex', alignItems: 'center', gap: 28, paddingRight: 28, whiteSpace: 'nowrap' }}>
+        <li key={i} style={{ display: 'flex', alignItems: 'center', gap: 28, paddingInlineEnd: 28, whiteSpace: 'nowrap' }}>
           {w.href ? <a href={w.href} tabIndex={copy > 0 ? -1 : undefined}>{w.text}</a> : <span>{w.text}</span>}
           <span aria-hidden="true" style={{ fontSize: 9 }}>✦</span>
         </li>
